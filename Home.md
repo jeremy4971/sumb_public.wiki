@@ -89,9 +89,10 @@ When the menu bar is full, SUMB can get hidden behind the notch. Run the followi
 
 In Jamf, use this [Extension Attribute](https://github.com/jeremy4971/sumb_public/blob/main/extension_attribute_jamf/scheduled-version-date.sh) to display a computer's update deadline.
 
-### With Jamf, schedule a DDM update in the Blueprints menu
+### Declarative Device Management (DDM)
 
+With Jamf, schedule a DDM update in the Blueprints menu
 ![Blueprint](https://github.com/jeremy4971/sumb_public/blob/main/screenshots/jamf-blueprint3.png)
 
-### On SimpleMDM, create a Managed Software Update profile
+On SimpleMDM, create a Managed Software Update profile
 ![DDM update on SimpleMDM](https://github.com/jeremy4971/sumb_public/blob/main/screenshots/simplemdm_ddm.png)
