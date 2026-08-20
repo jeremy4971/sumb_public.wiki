@@ -2,7 +2,7 @@
 Use this pre-configured [.mobileconfig](https://github.com/jeremy4971/sumb_public/blob/main/configuration_profile/SUMB_Settings.mobileconfig), the [JSON manifest for Jamf](https://github.com/jeremy4971/sumb_public/blob/main/jamf_manifest/fr.jeremyb.sumb.json), or manually configure your MDM using the settings below.
 
 ### Application & Custom Settings
-Bundle ID : `fr.jeremyb.sumb`
+File domain : `fr.jeremyb.sumb`
 
 ![Jamf Custom Settings](https://github.com/jeremy4971/sumb_public/blob/main/screenshots/custom_settings.png)
 
@@ -44,7 +44,7 @@ Bundle ID : `fr.jeremyb.sumb`
 ```
 
 ### Managed Notification
-File domain : `fr.jeremyb.sumb`
+Bundle ID : `fr.jeremyb.sumb`
 
 ![Jamf Managed Notification](https://github.com/jeremy4971/sumb_public/blob/main/screenshots/managed_notification.png)
 
