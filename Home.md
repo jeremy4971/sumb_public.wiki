@@ -95,8 +95,10 @@ In Jamf, use this [Extension Attribute](https://github.com/jeremy4971/sumb_publi
 
 ### Declarative Device Management (DDM)
 
-With Jamf, schedule a DDM update in the Blueprints menu
+#### Jamf
+Schedule a DDM update in the Blueprints menu
 ![Blueprint](https://github.com/jeremy4971/sumb_public/blob/main/screenshots/jamf-blueprint3.png)
 
-On SimpleMDM, create a Managed Software Update profile
+#### SimpleMDM
+Create a Managed Software Update profile
 ![DDM update on SimpleMDM](https://github.com/jeremy4971/sumb_public/blob/main/screenshots/simplemdm_ddm.png)
