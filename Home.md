@@ -1,7 +1,8 @@
 ## Managed Settings with a Configuration Profile
 Use this pre-configured [.mobileconfig](https://github.com/jeremy4971/sumb_public/blob/main/configuration_profile/SUMB_Settings.mobileconfig), the [JSON manifest for Jamf](https://github.com/jeremy4971/sumb_public/blob/main/jamf_manifest/fr.jeremyb.sumb.json), or manually configure your MDM using the settings below.
 
-### Application & Custom Settings : fr.jeremyb.sumb
+### Application & Custom Settings : 
+Bundle ID : `fr.jeremyb.sumb`
 
 ![Jamf Custom Settings](https://github.com/jeremy4971/sumb_public/blob/main/screenshots/custom_settings.png)
 
@@ -42,13 +43,15 @@ Use this pre-configured [.mobileconfig](https://github.com/jeremy4971/sumb_publi
 </plist>
 ```
 
-### Managed Notification : fr.jeremyb.sumb
+### Managed Notification :
+File domain : `fr.jeremyb.sumb`
 
 ![Jamf Managed Notification](https://github.com/jeremy4971/sumb_public/blob/main/screenshots/managed_notification.png)
 
   
 
-### Managed Login Item (LaunchAgent) : Team ID 73MS2PM6D7
+### Managed Login Item (LaunchAgent) :
+Team ID : `73MS2PM6D7`
 
 ![Jamf Login Items](https://github.com/jeremy4971/sumb_public/blob/main/screenshots/managed_login_item.png)
 
