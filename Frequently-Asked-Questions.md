@@ -15,7 +15,7 @@ The actual background processes, including checking, downloading, installing, an
 
 ### Do SUMB notifications replace native macOS/DDM prompts?
 
-SUMB doesn't replace native Apple prompts; it supplements them by matching their style.
+SUMB doesn't replace native Apple prompts, it supplements them by matching their style.
 
 Since standard DDM notifications can be sparse and easy for users to overlook, SUMB provides predictable delivery visibility. To keep the experience consistent, match SUMB's messaging to Apple's native wording. You can also restrict SUMB alerts to the final two or three days of the countdown, leaving native notifications to handle the initial window.
 
