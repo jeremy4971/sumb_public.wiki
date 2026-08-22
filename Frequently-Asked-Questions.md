@@ -25,7 +25,7 @@ The installation may be pending due to background activity or system constraints
 
 ### Why does the app icon look like the standard System Settings icon?
 
-SUMB uses this icon so its notifications closely mirror native Apple update prompts, providing a familiar and seamless experience for end users.
+SUMB uses this icon so its notifications closely mirror native Apple update prompts, providing a familiar experience for end users.
 
 ### Notifications disappear after a few seconds instead of staying on screen.
 
