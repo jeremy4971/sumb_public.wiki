@@ -55,7 +55,7 @@ Yes. As long as I rely on SUMB for my own fleet management, I will actively main
 
 ### My security team is reluctant to deploy this.
 
-You can share [this security notice](https://github.com/jeremy4971/sumb_public#) with them. It summarizes what SUMB does and does not do from a technical and permissions perspective.
+You can share [this security notice](https://github.com/jeremy4971/sumb_public?tab=security-ov-file#security-practices) with them. It summarizes what SUMB does and does not do from a technical and permissions perspective.
 
 ### When will the source code be published?
 
