@@ -64,7 +64,6 @@ Experimental. When the menu bar is full, SUMB can get hidden behind the notch. R
     # Show notch
     /Applications/SUMB.app/Contents/MacOS/SUMB -notch
 
-## Miscellaneous
 
 ### Uninstall SUMB
 
