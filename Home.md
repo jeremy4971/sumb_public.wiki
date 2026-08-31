@@ -2,23 +2,23 @@
 Use this pre-configured [.mobileconfig](https://github.com/jeremy4971/sumb_public/blob/main/configuration_profile/SUMB_Settings.mobileconfig), the [JSON manifest for Jamf](https://github.com/jeremy4971/sumb_public/blob/main/jamf_manifest/fr.jeremyb.sumb.json), or manually configure your MDM using the settings below.
 
 ### Preference keys
-| Key | Title | Type | Default | Description |
-|---|---|---|---|---|
-| `hideIconWhenUpToDate` | Hide Menu Bar Icon When Up to Date | boolean | `false` | Remove the SUMB icon from the menu bar when the Mac is up to date. |
-| `disableContextMenuActions` | Disable Context Menu Actions | boolean | `false` | Hide the Settings menu. Holding Option while right-clicking still reveals it, as does relaunching SUMB.app. |
-| `ignoreAppleUpdateChannel` | Ignore Apple Update Channel | boolean | `false` | Ignore updates from the standard Apple software update channel; only take managed update declarations (DDM) into account. |
-| `notificationsEnabled` | Enable Notifications | boolean | `true` | Allow SUMB to post reminder notifications about the scheduled macOS update. |
-| `reminderThresholdDays` | Reminder Threshold (days) | integer | `2` | Days remaining before the update deadline at which SUMB starts sending reminder notifications. (min: 0) |
-| `reminderIntervalMinutes` | Reminder Interval (minutes) | integer | `120` | Time in minutes between two reminder notifications. (min: 1) |
-| `reminderNotificationTitle` | Reminder Notification Title | string | `Managed Update` | Title displayed in the reminder notification. |
-| `reminderNotificationBody` | Reminder Notification Body | string | `An update to macOS $VERSION has been scheduled for $DATE.` | Body text of the reminder notification. Supports `$VERSION` and `$DATE` variables. |
-| `localizedPopoverTitle` | Popover Title | string | `macOS Update` | Title shown at the top of the popover displayed when the user clicks the menu bar icon. |
-| `localizedRestartWarning` | Restart Warning | string | `Be aware that your Mac will automatically restart after the deadline. [Learn more...](https://support.apple.com/en-us/100100)` | Warning text about the automatic restart at the deadline. Supports Markdown links. |
-| `localizedUpdateNowButton` | Update Now Button Label | string | `Open Software Update` | Label of the button that takes the user to Software Update. |
-| `localizedUpToDateMessage` | Up to Date Message | string | `Your Mac is up to date.` | Message displayed in the popover when the Mac is up to date. |
-| `localizedUpdatingMenuBar` | Updating Menu Bar Text | string | `Preparing update...` | Text shown in the menu bar while the update is being prepared. |
-| `localizedDayPrefix` | Day Prefix | string | *(empty)* | Text placed before the number of days remaining in the menu bar countdown. |
-| `localizedDaySuffix` | Day Suffix | string | `d` | Suffix appended to the number of days remaining (e.g. "j" in French, "t" in German). |
+| Key | Type | Default | Description |
+|---|---|---|---|
+| `hideIconWhenUpToDate` | boolean | `false` | Remove the SUMB icon from the menu bar when the Mac is up to date. |
+| `disableContextMenuActions` | boolean | `false` | Hide the Settings menu. Holding Option while right-clicking still reveals it, as does relaunching SUMB.app. |
+| `ignoreAppleUpdateChannel` | boolean | `false` | Ignore updates from the standard Apple software update channel; only take managed update declarations (DDM) into account. |
+| `notificationsEnabled` | boolean | `true` | Allow SUMB to post reminder notifications about the scheduled macOS update. |
+| `reminderThresholdDays` | integer | `2` | Days remaining before the update deadline at which SUMB starts sending reminder notifications. (min: 0) |
+| `reminderIntervalMinutes` | integer | `120` | Time in minutes between two reminder notifications. (min: 1) |
+| `reminderNotificationTitle` | string | `Managed Update` | Title displayed in the reminder notification. |
+| `reminderNotificationBody` | string | `An update to macOS $VERSION has been scheduled for $DATE.` | Body text of the reminder notification. Supports `$VERSION` and `$DATE` variables. |
+| `localizedPopoverTitle` | string | `macOS Update` | Title shown at the top of the popover displayed when the user clicks the menu bar icon. |
+| `localizedRestartWarning` | string | `Be aware that your Mac will automatically restart after the deadline. [Learn more...](https://support.apple.com/en-us/100100)` | Warning text about the automatic restart at the deadline. Supports Markdown links. |
+| `localizedUpdateNowButton` | string | `Open Software Update` | Label of the button that takes the user to Software Update. |
+| `localizedUpToDateMessage` | string | `Your Mac is up to date.` | Message displayed in the popover when the Mac is up to date. |
+| `localizedUpdatingMenuBar` | string | `Preparing update...` | Text shown in the menu bar while the update is being prepared. |
+| `localizedDayPrefix` | string | *(empty)* | Text placed before the number of days remaining in the menu bar countdown. |
+| `localizedDaySuffix` | string | `d` | Suffix appended to the number of days remaining (e.g. "j" in French, "t" in German). |
 
 ### Application & Custom Settings
 File domain : `fr.jeremyb.sumb`
