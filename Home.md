@@ -13,7 +13,7 @@ Use this pre-configured [.mobileconfig](https://github.com/jeremy4971/sumb_publi
 | `reminderNotificationTitle` | string | `Managed Update` | Title displayed in the reminder notification. |
 | `reminderNotificationBody` | string | `An update to macOS $VERSION has been scheduled for $DATE.` | Body text of the reminder notification. Supports `$VERSION` and `$DATE` variables. |
 | `localizedPopoverTitle` | string | `macOS Update` | Title shown at the top of the popover displayed when the user clicks the menu bar icon. |
-| `localizedRestartWarning` | string | `Be aware that your Mac will automatically restart after the deadline. [Learn more...](https://support.apple.com/en-us/100100)` | Warning at the bottom of the popover about the automatic restart at the deadline. Supports Markdown links. |
+| `localizedRestartWarning` | string | `Be aware that your Mac will automatically restart after the deadline. [Learn more...](https://support.apple.com/en-us/100100)` | Warning at the bottom of the popover. Supports Markdown links. |
 | `localizedUpdateNowButton` | string | `Open Software Update` | Label of the button that takes the user to Software Update. |
 | `localizedUpToDateMessage` | string | `Your Mac is up to date.` | Message displayed in the popover when the Mac is up to date. |
 | `localizedUpdatingMenuBar` | string | `Preparing update...` | Text shown in the menu bar while the update is being prepared. |
