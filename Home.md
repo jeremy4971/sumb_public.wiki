@@ -2,6 +2,7 @@
 Use this pre-configured [.mobileconfig](https://github.com/jeremy4971/sumb_public/blob/main/configuration_profile/SUMB_Settings.mobileconfig), the [JSON manifest for Jamf](https://github.com/jeremy4971/sumb_public/blob/main/jamf_manifest/fr.jeremyb.sumb.json), or manually configure your MDM using the settings below.
 
 ### Preference keys
+File domain : `fr.jeremyb.sumb`
 | Key | Type | Default | Description |
 |---|---|---|---|
 | `hideIconWhenUpToDate` | boolean | `false` | Remove the SUMB icon from the menu bar when the Mac is up to date. |
