@@ -66,11 +66,11 @@ File domain : `fr.jeremyb.sumb`
 ```
 
 ### Managed Notification
-Bundle ID : `fr.jeremyb.sumb`
+<img width="382" height="101" alt="notification-tcc" src="https://github.com/user-attachments/assets/80d5a4d4-5b69-44c1-86f8-f7708aa159d7" />
 
-![Jamf Managed Notification](https://github.com/jeremy4971/sumb_public/blob/main/screenshots/managed_notification.png)
+To suppress this prompt and programmatically allow SUMB's notifications, you need to manage the bundle ID `fr.jeremyb.sumb` in your MDM. I recommend setting the alert banner type to persistent to ensure end users do not miss the reminder.
 
-  
+<img width="800" alt="Jamf Managed Notification" src="https://github.com/jeremy4971/sumb_public/blob/main/screenshots/managed_notification.png" />
 
 ### Managed Login Item (LaunchAgent)
 Team ID : `73MS2PM6D7`
