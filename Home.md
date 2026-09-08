@@ -68,14 +68,14 @@ File domain : `fr.jeremyb.sumb`
 ### Managed Notification
 <img width="382" height="101" alt="notification-tcc" src="https://github.com/user-attachments/assets/80d5a4d4-5b69-44c1-86f8-f7708aa159d7" />
 
-To suppress this prompt and programmatically allow SUMB's notifications, you need to manage the bundle ID `fr.jeremyb.sumb` in your MDM. I recommend setting the alert banner type to persistent to ensure end users do not miss the reminder.
+To suppress this prompt and programmatically allow SUMB's notifications, you need to manage the bundle ID `fr.jeremyb.sumb` in your MDM. I recommend setting the alert banner type to **Persistent** to ensure end users do not miss the reminders.
 
 <img width="800" alt="Jamf Managed Notification" src="https://github.com/jeremy4971/sumb_public/blob/main/screenshots/managed_notification.png" />
 
 ### Managed Login Item (LaunchAgent)
 <img width="300" alt="login-item" src="https://github.com/user-attachments/assets/d8d721bb-36fe-4316-8a87-f66c2d6a7444" />
 
-To suppress this dialog, allow Team ID `73MS2PM6D7` in your MDM. This will prevent users from closing the menu bar icon.
+To suppress this dialog, allow Team ID `73MS2PM6D7` in your MDM. This will prevent users from disabling the LaunchAgent.
 
 ![Jamf Login Items](https://github.com/jeremy4971/sumb_public/blob/main/screenshots/managed_login_item.png)
 
