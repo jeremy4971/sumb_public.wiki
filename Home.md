@@ -73,7 +73,9 @@ To suppress this prompt and programmatically allow SUMB's notifications, you nee
 <img width="800" alt="Jamf Managed Notification" src="https://github.com/jeremy4971/sumb_public/blob/main/screenshots/managed_notification.png" />
 
 ### Managed Login Item (LaunchAgent)
-Team ID : `73MS2PM6D7`
+<img width="300" alt="login-item" src="https://github.com/user-attachments/assets/d8d721bb-36fe-4316-8a87-f66c2d6a7444" />
+
+To suppress this dialog, allow Team ID `73MS2PM6D7` in your MDM. This will prevent users from closing the menu bar icon.
 
 ![Jamf Login Items](https://github.com/jeremy4971/sumb_public/blob/main/screenshots/managed_login_item.png)
 
