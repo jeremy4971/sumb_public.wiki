@@ -7,6 +7,8 @@ In the past, when enforcing an update via a classic MDM command or profile, you 
 ### How does a scheduled DDM update work?
 [Apple's documentation](https://support.apple.com/guide/deployment/install-and-enforce-software-updates-depd30715cbb/web) covers the full technical specification in detail.
 
+<img width="600" alt="apple-update-workflow" src="https://github.com/user-attachments/assets/72314852-86b6-4b3f-ade6-d576faf5476a" />
+
 ### What is SUMB, and what does it do?
 
 SUMB is essentially a lightweight countdown timer for your menu bar. It doesn't perform system tasks directly, but rather gives the end user clear context when a DDM software update is scheduled.
