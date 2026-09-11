@@ -125,3 +125,6 @@ Schedule a DDM update in the Blueprints menu
 #### SimpleMDM
 Create a Managed Software Update profile
 ![DDM update on SimpleMDM](https://github.com/jeremy4971/sumb_public/blob/main/screenshots/simplemdm_ddm.png)
+
+### Frequently Asked Questions
+Find answers to common questions about the app in the [FAQ](https://github.com/jeremy4971/sumb_public/wiki/Frequently-Asked-Questions).
