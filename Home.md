@@ -126,5 +126,10 @@ Schedule a DDM update in the Blueprints menu
 Create a Managed Software Update profile
 ![DDM update on SimpleMDM](https://github.com/jeremy4971/sumb_public/blob/main/screenshots/simplemdm_ddm.png)
 
+### Troubleshooting
+Holding Option and right-clicking the menu bar icon reveals the two update .plist files that SUMB uses to determine the deadline and target OS version.
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/967eb48c-28c0-4a5a-869c-320f6934570e" />
+
 ### Frequently Asked Questions
 Find answers to common questions about the app in the [FAQ](https://github.com/jeremy4971/sumb_public/wiki/Frequently-Asked-Questions).
