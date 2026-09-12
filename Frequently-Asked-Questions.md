@@ -4,7 +4,7 @@ Apple is pushing DDM heavily now, and most MDM solutions fully support these dec
 
 In the past, when enforcing an update via a classic MDM command or profile, you only knew the Mac received the payload, then you just had to hope it worked. With DDM, the device actively sends telemetry back, giving you granular updates like "Downloading," "Pending download," or "Pending install due to low battery." Here are [a few examples](https://github.com/jeremy4971/sumb_public/wiki#declarative-device-management-ddm) of DDM configurations across different MDMs.
 
-### How does a scheduled DDM update work?
+### How does an enforced software update work?
 [Apple's documentation](https://support.apple.com/guide/deployment/install-and-enforce-software-updates-depd30715cbb/web) covers the full technical specification in detail.
 
 <img width="600" alt="apple-update-workflow" src="https://github.com/user-attachments/assets/72314852-86b6-4b3f-ade6-d576faf5476a" />
