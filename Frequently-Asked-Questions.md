@@ -9,6 +9,8 @@ In the past, when enforcing an update via a classic MDM command or profile, you 
 
 <img width="600" alt="apple-update-workflow" src="https://github.com/user-attachments/assets/72314852-86b6-4b3f-ade6-d576faf5476a" />
 
+<img width="600" alt="apple-update-workflow" src="https://github.com/user-attachments/assets/8c627059-9b77-49c0-9427-7c643a000661" />
+
 ### What is SUMB, and what does it do?
 
 SUMB is essentially a lightweight countdown timer for your menu bar. It doesn't perform system tasks directly, but rather gives the end user clear context when a DDM software update is scheduled.
