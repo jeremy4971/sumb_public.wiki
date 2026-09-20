@@ -53,8 +53,10 @@ File domain : `fr.jeremyb.sumb`
 	<string>Open Software Update</string>
 	<key>localizedUpdatingMenuBar</key>
 	<string>Preparing update...</string>
+	<key>notificationSound</key>
+	<string></string>
 	<key>notificationsEnabled</key>
-	<true/>
+	<false/>
 	<key>reminderIntervalMinutes</key>
 	<integer>120</integer>
 	<key>reminderNotificationBody</key>
