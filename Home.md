@@ -119,9 +119,12 @@ Experimental. When the menu bar is full, SUMB can get hidden behind the notch. R
     # Reload preferences
     killall cfprefsd
 
-### Extension Attribute
+### Extension Attribute for Jamf
 
-In Jamf, use this [Extension Attribute](https://github.com/jeremy4971/sumb_public/blob/main/extension_attribute_jamf/scheduled-version-date.sh) to display a computer's update deadline.
+In Jamf, use this [Extension Attribute](https://github.com/jeremy4971/sumb_public/blob/main/jamf_assets/extension_attribute/scheduled_version_date.sh) to display a computer's update deadline.
+
+### Patch Definition for Jamf
+You can find a patch definition [here](https://github.com/jeremy4971/sumb_public/blob/main/jamf_assets/software_title_editor/sumb_github_releases.json) for [Jamf Software Title Editor](https://learn.jamf.com/r/en-US/title-editor/Title_Editor_Documentation) / [Jamf Pro Patch Management](https://learn.jamf.com/r/en-US/jamf-pro-documentation-current/PatchManagement).
 
 ### Declarative Device Management (DDM)
 
