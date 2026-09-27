@@ -36,6 +36,8 @@ File domain : `fr.jeremyb.sumb`
 <dict>
 	<key>disableContextMenuActions</key>
 	<false/>
+	<key>dotBlinkingDays</key>
+	<integer>0</integer>
 	<key>hideIconWhenUpToDate</key>
 	<false/>
 	<key>ignoreAppleUpdateChannel</key>
@@ -57,7 +59,7 @@ File domain : `fr.jeremyb.sumb`
 	<key>notificationSound</key>
 	<string></string>
 	<key>notificationsEnabled</key>
-	<false/>
+	<true/>
 	<key>reminderIntervalMinutes</key>
 	<integer>120</integer>
 	<key>reminderNotificationBody</key>
