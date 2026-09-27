@@ -10,15 +10,16 @@ File domain : `fr.jeremyb.sumb`
 | `ignoreAppleUpdateChannel` | boolean | `false` | Ignore updates from the standard Apple software update channel; only take managed update declarations (DDM) into account. |
 | `notificationsEnabled` | boolean | `true` | Allow SUMB to post reminder notifications about the scheduled macOS update. |
 | `notificationSound` | string | *(empty)* | Sound played with the notification. Leave empty for the system default tone. Only files located in `/System/Library/Sounds` are supported (e.g., `Blow.aiff`, `Sosumi.aiff`, `Morse.aiff`). |
+| `dotBlinkingDays` | integer | `0` | Number of days before the update deadline at which the red dot on the menu bar icon starts blinking. `0` turns blinking off. |
 | `reminderThresholdDays` | integer | `2` | Days remaining before the update deadline at which SUMB starts sending reminder notifications. (min: 0) |
 | `reminderIntervalMinutes` | integer | `120` | Time in minutes between two reminder notifications. (min: 1) |
 | `reminderNotificationTitle` | string | `Managed Update` | Title displayed in the reminder notification. |
 | `reminderNotificationBody` | string | `An update to macOS $VERSION has been scheduled for $DATE.` | Body text of the reminder notification. Supports `$VERSION` and `$DATE` variables. |
 | `localizedPopoverTitle` | string | `macOS Update` | Title shown at the top of the popover displayed when the user clicks the menu bar icon. |
 | `localizedRestartWarning` | string | `Be aware that your Mac will automatically restart after the deadline. [Learn more...](https://support.apple.com/en-us/100100)` | Warning at the bottom of the popover. Supports Markdown links. |
-| `localizedUpdateNowButton` | string | `Open Software Update` | Label of the button that takes the user to Software Update. String also used for the button in the notification. |
+| `localizedUpdateNowButton` | string | `Open Software Update` | Label of the button that takes the user to Software Update. |
 | `localizedUpToDateMessage` | string | `Your Mac is up to date.` | Message displayed in the popover when the Mac is up to date. |
-| `localizedUpdatingMenuBar` | string | `Preparing update...` | Text shown in the menu bar while the update is being prepared. String also used in the final notification when the deadline is reached. |
+| `localizedUpdatingMenuBar` | string | `Preparing update...` | Text shown in the menu bar while the update is being prepared. |
 | `localizedDayPrefix` | string | *(empty)* | Text placed before the number of days remaining in the menu bar countdown. |
 | `localizedDaySuffix` | string | `d` | Suffix appended to the number of days remaining (e.g. "j" in French, "t" in German). |
 
