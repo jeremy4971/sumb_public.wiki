@@ -97,27 +97,32 @@ Experimental. When the menu bar is full, SUMB can get hidden behind the notch. R
 
 
 ### Uninstall SUMB
+Use the [payload-free uninstaller package](https://github.com/jeremy4971/sumb_public/releases/download/v1.3.0/SUMBUninstaller-1.0.0.pkg) or the script below.
 
-    # Read current user
-    CURRENT_USER=$(stat -f %Su /dev/console)
-    USER_ID=$(id -u "$CURRENT_USER")
-    
-    # Unload LaunchAgent
-    sudo launchctl bootout gui/$USER_ID /Library/LaunchAgents/fr.jeremyb.sumb.plist
-    
-    # Kill SUMB if still running
-	if pgrep -x "SUMB"; then
-		killall -9 "SUMB"
-	fi
-    
-    # Remove files
-    sudo rm -rf "/Applications/SUMB.app"
-    sudo rm -f "/Library/LaunchAgents/fr.jeremyb.sumb.plist"
-    sudo rm -f "/Users/$CURRENT_USER/Library/Preferences/fr.jeremyb.sumb.plist"
-    sudo pkgutil --forget "fr.jeremyb.sumb"
-    
-    # Reload preferences
-    killall cfprefsd
+```
+#!/bin/zsh
+
+# Read current user
+CURRENT_USER=$(/usr/bin/stat -f %Su /dev/console)
+USER_ID=$(/usr/bin/id -u "$CURRENT_USER")
+
+# Unload LaunchAgent
+/bin/launchctl bootout gui/$USER_ID /Library/LaunchAgents/fr.jeremyb.sumb.plist
+
+# Kill SUMB if still running
+if /usr/bin/pgrep -x "SUMB"; then
+	/usr/bin/killall -9 "SUMB"
+fi
+
+# Remove files
+/bin/rm -rf "/Applications/SUMB.app"
+/bin/rm -f "/Library/LaunchAgents/fr.jeremyb.sumb.plist"
+/bin/rm -f "/Users/$CURRENT_USER/Library/Preferences/fr.jeremyb.sumb.plist"
+/usr/sbin/pkgutil --forget "fr.jeremyb.sumb"
+
+# Reload preferences
+/usr/bin/killall cfprefsd
+```
 
 ### Extension Attribute for Jamf
 
