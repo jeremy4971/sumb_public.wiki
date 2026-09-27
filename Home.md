@@ -1,5 +1,5 @@
 ## Managed Settings with a Configuration Profile
-Use this pre-configured [.mobileconfig](https://github.com/jeremy4971/sumb_public/blob/main/configuration_profile/SUMB_Settings_Full.mobileconfig), the [JSON manifest for Jamf](https://github.com/jeremy4971/sumb_public/blob/main/jamf_assets/json_manifest/fr.jeremyb.sumb.json) ([Documentation](https://developer.jamf.com/jamf-pro/docs/application-custom-settings#jamf-pro)), or manually configure your MDM using the settings below.
+Use the pre-configured .mobileconfig ([MDM version](https://github.com/jeremy4971/sumb_public/blob/main/configuration_profile/SUMB_Settings_Full.mobileconfig) · [Local version](https://github.com/jeremy4971/sumb_public/blob/main/configuration_profile/SUMB_Settings_Light.mobileconfig)), the [JSON manifest for Jamf](https://github.com/jeremy4971/sumb_public/blob/main/jamf_assets/json_manifest/fr.jeremyb.sumb.json) ([documentation](https://developer.jamf.com/jamf-pro/docs/application-custom-settings#jamf-pro)), or manually configure your MDM using the settings below.
 
 ### Preference keys
 File domain : `fr.jeremyb.sumb`
