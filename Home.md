@@ -9,7 +9,7 @@ File domain : `fr.jeremyb.sumb`
 | `disableContextMenuActions` | boolean | `false` | Hide the Settings menu. Holding Option while right-clicking still reveals it, as does relaunching SUMB.app. |
 | `ignoreAppleUpdateChannel` | boolean | `false` | Ignore updates from the standard Apple software update channel; only take managed update declarations (DDM) into account. |
 | `notificationsEnabled` | boolean | `true` | Allow SUMB to post reminder notifications about the scheduled macOS update. |
-| `notificationSound` | string | *(empty)* | Sound played with the notification. Leave empty for the system default tone. Only files located in `/System/Library/Sounds` are supported (e.g., `Blow.aiff`, `Sosumi.aiff`, `Morse.aiff`). |
+| `notificationSound` | string | *(empty)* | Sound played with the notification. Leave empty for the system default tone. Only files located in `/System/Library/Sounds` are supported (e.g., type `Blow.aiff`, `Sosumi.aiff`, or `Morse.aiff`). |
 | `dotBlinkingDays` | integer | `0` | Number of days before the update deadline at which the red dot on the menu bar icon starts blinking. `0` turns blinking off. |
 | `reminderThresholdDays` | integer | `2` | Days remaining before the update deadline at which SUMB starts sending reminder notifications. (min: 0) |
 | `reminderIntervalMinutes` | integer | `120` | Time in minutes between two reminder notifications. (min: 1) |
