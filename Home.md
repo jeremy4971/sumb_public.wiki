@@ -95,6 +95,31 @@ Experimental. When the menu bar is full, SUMB can get hidden behind the notch. R
     # Show notch
     /Applications/SUMB.app/Contents/MacOS/SUMB -notch
 
+## Jamf Assets
+
+### Extension Attribute
+
+In Jamf, use this [Extension Attribute](https://github.com/jeremy4971/sumb_public/blob/main/jamf_assets/extension_attribute/scheduled_version_date.sh) to display a computer's update deadline.
+
+### Patch Definition
+
+Access the SUMB patch definition for Jamf Software Title Editor / Patch Management [here](https://github.com/jeremy4971/sumb_public/blob/main/jamf_assets/software_title_editor/SUMB.json). You can also add my custom patch source to your Jamf Pro server. Please note that this is still experimental. Read the [How-to guide](https://learn.jamf.com/r/en-US/jamf-pro-documentation-11.31.0/Adding_a_Patch_External_Source_to_Jamf_Pro?content-lang=en-US) for setup instructions.
+
+* Host: `patch.jeremyb.fr`
+* Port: `443`
+* SSL: `Yes`
+
+## Declarative Device Management (DDM)
+
+### Jamf
+Schedule a DDM update in the Blueprints menu
+![Blueprint](https://github.com/jeremy4971/sumb_public/blob/main/screenshots/jamf-blueprint3.png)
+
+### SimpleMDM
+Create a Managed Software Update profile
+![DDM update on SimpleMDM](https://github.com/jeremy4971/sumb_public/blob/main/screenshots/simplemdm_ddm.png)
+
+## Miscellaneous
 
 ### Uninstall SUMB
 Use the [payload-free uninstaller package](https://github.com/jeremy4971/sumb_public/releases/download/v1.3.0/SUMBUninstaller-1.0.0.pkg) or the script below.
@@ -123,28 +148,6 @@ fi
 # Reload preferences
 /usr/bin/killall cfprefsd
 ```
-
-### Extension Attribute for Jamf
-
-In Jamf, use this [Extension Attribute](https://github.com/jeremy4971/sumb_public/blob/main/jamf_assets/extension_attribute/scheduled_version_date.sh) to display a computer's update deadline.
-
-### Patch Definition for Jamf
-
-Access the SUMB patch definition for Jamf Software Title Editor / Patch Management [here](https://github.com/jeremy4971/sumb_public/blob/main/jamf_assets/software_title_editor/SUMB.json). You can also add my custom patch source to your Jamf Pro server. Please note that this is still experimental. Read the [How-to guide](https://learn.jamf.com/r/en-US/jamf-pro-documentation-11.31.0/Adding_a_Patch_External_Source_to_Jamf_Pro?content-lang=en-US) for setup instructions.
-
-* Host: `patch.jeremyb.fr`
-* Port: `443`
-* SSL: `Yes`
-
-### Declarative Device Management (DDM)
-
-#### Jamf
-Schedule a DDM update in the Blueprints menu
-![Blueprint](https://github.com/jeremy4971/sumb_public/blob/main/screenshots/jamf-blueprint3.png)
-
-#### SimpleMDM
-Create a Managed Software Update profile
-![DDM update on SimpleMDM](https://github.com/jeremy4971/sumb_public/blob/main/screenshots/simplemdm_ddm.png)
 
 ### Troubleshooting
 Holding Option and right-clicking the menu bar icon reveals the two update .plist files that SUMB uses to determine the deadline and target OS version.
