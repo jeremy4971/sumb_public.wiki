@@ -6,7 +6,7 @@ File domain : `fr.jeremyb.sumb`
 | Key | Type | Default | Description |
 |---|---|---|---|
 | `hideIconWhenUpToDate` | boolean | `false` | Remove the SUMB icon from the menu bar when the Mac is up to date. |
-| `showDockIcon` | boolean | `false` | Show the SUMB icon in the Dock when an update is available. |
+| `showDockIcon` | boolean | `false` | Show the SUMB icon in the Dock when an update is available, with the countdown in a red badge. |
 | `disableContextMenuActions` | boolean | `false` | Hide the Settings menu. Holding Option while right-clicking the menu bar icon still reveals it, as does relaunching SUMB.app. |
 | `ignoreAppleUpdateChannel` | boolean | `false` | Ignore updates from the standard Apple software update channel; only take managed update declarations (DDM) into account. |
 | `notificationsEnabled` | boolean | `true` | Allow SUMB to post reminder notifications about the scheduled macOS update. |
