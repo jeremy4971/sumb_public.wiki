@@ -6,7 +6,8 @@ File domain : `fr.jeremyb.sumb`
 | Key | Type | Default | Description |
 |---|---|---|---|
 | `hideIconWhenUpToDate` | boolean | `false` | Remove the SUMB icon from the menu bar when the Mac is up to date. |
-| `disableContextMenuActions` | boolean | `false` | Hide the Settings menu. Holding Option while right-clicking still reveals it, as does relaunching SUMB.app. |
+| `showDockIcon` | boolean | `false` | Show the SUMB icon in the Dock when an update is available. |
+| `disableContextMenuActions` | boolean | `false` | Hide the Settings menu. Holding Option while right-clicking the menu bar icon still reveals it, as does relaunching SUMB.app. |
 | `ignoreAppleUpdateChannel` | boolean | `false` | Ignore updates from the standard Apple software update channel; only take managed update declarations (DDM) into account. |
 | `notificationsEnabled` | boolean | `true` | Allow SUMB to post reminder notifications about the scheduled macOS update. |
 | `notificationSound` | string | *(empty)* | Sound played with the notification. Type only the filename with its extension, not the full path. Leave empty for the system default tone. Only files located in `/System/Library/Sounds` are supported (e.g., `Blow.aiff` `Sosumi.aiff` `Morse.aiff`). |
@@ -22,6 +23,7 @@ File domain : `fr.jeremyb.sumb`
 | `localizedUpdatingMenuBar` | string | `Preparing update...` | Text shown in the menu bar while the update is being prepared. |
 | `localizedDayPrefix` | string | *(empty)* | Text placed before the number of days remaining in the menu bar countdown. |
 | `localizedDaySuffix` | string | `d` | Suffix appended to the number of days remaining (e.g. "j" in French, "t" in German). |
+
 
 
 ### Application & Custom Settings
@@ -68,6 +70,8 @@ File domain : `fr.jeremyb.sumb`
 	<string>Managed Update</string>
 	<key>reminderThresholdDays</key>
 	<integer>2</integer>
+	<key>showDockIcon</key>
+	<false/>
 </dict>
 </plist>
 ```
