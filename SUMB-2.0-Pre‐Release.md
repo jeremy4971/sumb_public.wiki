@@ -115,7 +115,7 @@ You will get one popup reminder per selected hour.</string>
 ### Popup Scheduler
 SUMB can ask users to update their macOS during hours they choose. The weekly grid runs Monday to Sunday with one box per hour. Drag over boxes to select them: green for suggested hours in Settings, blue in the user's Scheduler window.
 
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/2c509fdb-6c60-4313-b28f-b44b1d7e0a36" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/2c509fdb-6c60-4313-b28f-b44b1d7e0a36" />
 
 **Suggested schedule:**
 Set it with a profile, which locks the grid, using the keys `popupCal1MondayHours` to `popupCal7SundayHours`. Each key lists hours separated by commas: `9,10,11,14,15` suggests 09h00>11h59h and 14h00>15h59. An empty string suggests nothing that day.
@@ -126,7 +126,7 @@ Their schedule replaces the suggested one. Closing the window with nothing selec
 
 **Popups:** They appear only when a managed update has a DDM deadline not yet passed. They show at the start of each allowed hour, centered on every screen, and in front of all windows.
 
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/d7db7b60-e1d1-42fb-8c20-c02405b40952" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/d7db7b60-e1d1-42fb-8c20-c02405b40952" />
 
 **Notes:** Popups currently don't honor Focus Mode. However, they wait during virtual meetings (mic or camera in use), and full screen QuickTime, VLC, IINA, Keynote, PowerPoint or Canva presentations. Edge case : Google Slides outside of a virtual meeting is not supported.
 
