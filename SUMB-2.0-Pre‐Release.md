@@ -28,10 +28,10 @@ File domain: `fr.jeremyb.sumb`
 | `popupCal6SaturdayHours` | string | v2.0.0 | *(empty)* | Hours suggested on Saturday, comma-separated from 0 to 23. `0,1,2,3` suggests 0h to 3h59. |
 | `popupCal7SundayHours` | string | v2.0.0 | *(empty)* | Hours suggested on Sunday, comma-separated from 0 to 23. `0,1,2,3` suggests 0h to 3h59. |
 | `popupEnabled` | boolean | v2.0.0 | `false` | Show the popup reminder at the start of each allowed hour. |
-| `popupRescheduleButton` | string | v2.0.0 | `Remind Me` | Button that opens the Scheduler window. |
+| `popupRescheduleButton` | string | v2.0.0 | `Remind Me` | Label of button that opens the Scheduler window. |
 | `popupSchedulerHelp` | string | v2.0.0 | `Please select the times you are available to update your Mac.`<br>`You will get one popup reminder per selected hour.` | Instructions shown above the grid in the Scheduler window. |
 | `popupThresholdDays` | integer | v2.0.0 | `2` | Days remaining before the update deadline at which the Scheduler popup starts showing. |
-| `popupTitle` | string | v2.0.0 | `macOS Update` | Title of the Scheduler popup. |
+| `popupTitle` | string | v2.0.0 | `macOS Update` | Title of the popup reminder. |
 | `popupUpdateButton` | string.0 | v2.0 | `Update Now` | Label of the popup update button, opens Software Update. |
 | `showDockIcon` | boolean | v1.4.0 | `false` | Show the SUMB icon in the Dock when an update is available. |
 
