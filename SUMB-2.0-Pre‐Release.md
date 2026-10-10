@@ -130,3 +130,15 @@ Their schedule replaces the suggested one. Closing the window with nothing selec
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/d7db7b60-e1d1-42fb-8c20-c02405b40952" />
 
 **Notes:** Popups currently don't honor Focus Mode. However, they wait during virtual meetings (mic or camera in use), and full screen QuickTime, VLC, IINA, Keynote, PowerPoint or Canva presentations. Edge case : Google Slides outside of a virtual meeting is not supported.
+
+
+### Script
+Revert user's reminder schedule to the suggested schedule:
+```
+#!/bin/zsh
+
+CURRENT_USER=$(stat -f %Su /dev/console)
+defaults delete "/Users/$CURRENT_USER/Library/Preferences/fr.jeremyb.sumb.plist" schedulerHours
+killall -9 "SUMB"
+
+```
