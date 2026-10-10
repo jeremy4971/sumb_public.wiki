@@ -3,7 +3,7 @@ Use the pre-configured .mobileconfig ([MDM version](https://github.com/jeremy497
 
 ### Preference keys
 File domain : `fr.jeremyb.sumb`
-| Key | Type | Introduced with version | Default | Description |
+| Key | Type | Introduced with | Default | Description |
 |---|---|---|---|---|
 | `hideIconWhenUpToDate` | boolean | 1.0.0 | `false` | Remove the SUMB icon from the menu bar when the Mac is up to date. |
 | `showDockIcon` | boolean | 1.4.0 | `false` | Show the SUMB icon in the Dock when an update is available, with the countdown in a red badge. |
