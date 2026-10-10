@@ -16,23 +16,23 @@ File domain: `fr.jeremyb.sumb`
 | `notificationTitle` | string | v2.0.0 | `Managed Update` | Title displayed in the reminder notification. Supports `$VERSION`, `$DATE` and `$COUNTDOWN` variables. |
 | `notificationsEnabled` | boolean | v1.0.0 | `false` | Allow SUMB to post reminder notifications about the scheduled macOS update. |
 | `popoverFooter` | string | v2.0.0 | `Be aware that your Mac will automatically restart after the deadline. [Learn more...](https://support.apple.com/en-us/100100)` | Warning at the bottom of the popover. Supports Markdown links. |
-| `popoverTitle` | string | v2.0.0 | `macOS Update` | Title shown at the top of the popover displayed when the user clicks the menu bar icon. |
+| `popoverTitle` | string | v2.0.0 | `macOS Update` | Title shown at the top of the popover. |
 | `popoverUpToDateMessage` | string | v2.0.0 | `Your Mac is up to date.` | Message displayed in the popover when the Mac is up to date. |
 | `popoverUpdateButton` | string | v2.0.0 | `Open Software Update` | Label of the button that takes the user to Software Update. |
 | `popupBody` | string | v2.0.0 | `An update to macOS $VERSION has been scheduled for $DATE.` | Message of the Scheduler popup. Supports `$VERSION`, `$DATE` and `$COUNTDOWN` variables. |
-| `popupCal1MondayHours` | string | v2.0.0 | `12,17` | Hours suggested on Monday, comma-separated from 0 to 23. `0,1,2,3` suggests 0h to 4h. Users can change their own schedule. |
-| `popupCal2TuesdayHours` | string | v2.0.0 | `12,17` | Hours suggested on Tuesday, comma-separated from 0 to 23. `0,1,2,3` suggests 0h to 4h. Users can change their own schedule. |
-| `popupCal3WednesdayHours` | string | v2.0.0 | `12,17` | Hours suggested on Wednesday, comma-separated from 0 to 23. `0,1,2,3` suggests 0h to 4h. Users can change their own schedule. |
-| `popupCal4ThursdayHours` | string | v2.0.0 | `12,17` | Hours suggested on Thursday, comma-separated from 0 to 23. `0,1,2,3` suggests 0h to 4h. Users can change their own schedule. |
-| `popupCal5FridayHours` | string | v2.0.0 | `12,17` | Hours suggested on Friday, comma-separated from 0 to 23. `0,1,2,3` suggests 0h to 4h. Users can change their own schedule. |
-| `popupCal6SaturdayHours` | string | v2.0.0 | *(empty)* | Hours suggested on Saturday, comma-separated from 0 to 23. `0,1,2,3` suggests 0h to 4h. Users can change their own schedule. |
-| `popupCal7SundayHours` | string | v2.0.0 | *(empty)* | Hours suggested on Sunday, comma-separated from 0 to 23. `0,1,2,3` suggests 0h to 4h. Users can change their own schedule. |
-| `popupEnabled` | boolean | v2.0.0 | `false` | Show the Scheduler popup at the start of each allowed hour, within `popupThresholdDays` of a managed update deadline. It waits while the mic or camera is in use, or while Keynote, PowerPoint, Canva, QuickTime Player, IINA or VLC is full screen, and shows within a minute once that ends (same allowed hour). Send Test Popup still works when it's off. |
-| `popupRescheduleButton` | string | v2.0.0 | `Remind Me` | Scheduler popup button that closes it and opens the Scheduler window. Escape does the same. |
+| `popupCal1MondayHours` | string | v2.0.0 | `12,17` | Hours suggested on Monday, comma-separated from 0 to 23. `0,1,2,3` suggests 0h to 3h59. |
+| `popupCal2TuesdayHours` | string | v2.0.0 | `12,17` | Hours suggested on Tuesday, comma-separated from 0 to 23. `0,1,2,3` suggests 0h to 3h59. |
+| `popupCal3WednesdayHours` | string | v2.0.0 | `12,17` | Hours suggested on Wednesday, comma-separated from 0 to 23. `0,1,2,3` suggests 0h to 3h59. |
+| `popupCal4ThursdayHours` | string | v2.0.0 | `12,17` | Hours suggested on Thursday, comma-separated from 0 to 23. `0,1,2,3` suggests 0h to 3h59. |
+| `popupCal5FridayHours` | string | v2.0.0 | `12,17` | Hours suggested on Friday, comma-separated from 0 to 23. `0,1,2,3` suggests 0h to 3h59. |
+| `popupCal6SaturdayHours` | string | v2.0.0 | *(empty)* | Hours suggested on Saturday, comma-separated from 0 to 23. `0,1,2,3` suggests 0h to 3h59. |
+| `popupCal7SundayHours` | string | v2.0.0 | *(empty)* | Hours suggested on Sunday, comma-separated from 0 to 23. `0,1,2,3` suggests 0h to 3h59. |
+| `popupEnabled` | boolean | v2.0.0 | `false` | Show the popup reminder at the start of each allowed hour. |
+| `popupRescheduleButton` | string | v2.0.0 | `Remind Me` | Button that opens the Scheduler window. |
 | `popupSchedulerHelp` | string | v2.0.0 | `Please select the times you are available to update your Mac.`<br>`You will get one popup reminder per selected hour.` | Instructions shown above the grid in the Scheduler window. |
-| `popupThresholdDays` | integer | v2.0.0 | `2` | Days remaining before the update deadline at which the Scheduler popup starts showing during allowed hours. It stops at the deadline, like notifications. (min: 0) |
+| `popupThresholdDays` | integer | v2.0.0 | `2` | Days remaining before the update deadline at which the Scheduler popup starts showing. |
 | `popupTitle` | string | v2.0.0 | `macOS Update` | Title of the Scheduler popup. |
-| `popupUpdateButton` | string.0 | v2.0 | `Update Now` | Default Scheduler popup button, opens Software Update. |
+| `popupUpdateButton` | string.0 | v2.0 | `Update Now` | Label of the popup update button, opens Software Update. |
 | `showDockIcon` | boolean | v1.4.0 | `false` | Show the SUMB icon in the Dock when an update is available. |
 
 ### Application & Custom Settings
