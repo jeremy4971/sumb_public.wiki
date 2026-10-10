@@ -1,3 +1,40 @@
+### Preference keys
+File domain: `fr.jeremyb.sumb`
+| Key | Type | Introduced in | Default | Description |
+|---|---|---|---|---|
+| `hideIconWhenUpToDate` | boolean | v1.0.0 | `false` | Remove the SUMB icon from the menu bar when the Mac is up to date. |
+| `hideSettings` | boolean | v2.0.0 | `false` | Hide the Settings menu. Holding Option while right-clicking the menu bar icon still reveals it, as does relaunching SUMB.app. |
+| `ignoreAppleUpdateChannel` | boolean | v1.0.3 | `false` | Ignore updates from the standard Apple software update channel; only take managed update declarations (DDM) into account. |
+| `menubarDotBlinkingThresholdDays` | integer | v2.0.0 | `2` | Number of days before the update deadline at which the red dot on the menu bar icon starts blinking. `0` turns blinking off. |
+| `menubarPrefix` | string | v2.0.0 | *(empty)* | Text placed before the number of days remaining in the menu bar countdown. |
+| `menubarPreparingMessage` | string | v2.0.0 | `Preparing update...` | Text shown in the menu bar while the update is being prepared. |
+| `menubarSuffix` | string | v2.0.0 | `d` | Text placed after the number of days remaining (e.g. "j" in French, "t" in German). |
+| `notificationBody` | string | v2.0.0 | `An update to macOS $VERSION has been scheduled for $DATE.` | Body text of the reminder notification. Supports `$VERSION`, `$DATE` and `$COUNTDOWN` variables. |
+| `notificationIntervalMinutes` | integer | v2.0.0 | `120` | Time in minutes between two reminder notifications. (min: 1) |
+| `notificationSound` | string | v1.1.1 | *(empty)* | Alert sound, played with the notification and the Scheduler popup. Type only the filename with its extension, not the full path. Leave empty for the system default tone. Only files located in `/System/Library/Sounds` are supported (e.g., `Blow.aiff` `Sosumi.aiff` `Morse.aiff`). |
+| `notificationThresholdDays` | integer | v2.0.0 | `4` | Days remaining before the update deadline at which SUMB starts sending reminder notifications. (min: 0) |
+| `notificationTitle` | string | v2.0.0 | `Managed Update` | Title displayed in the reminder notification. Supports `$VERSION`, `$DATE` and `$COUNTDOWN` variables. |
+| `notificationsEnabled` | boolean | v1.0.0 | `false` | Allow SUMB to post reminder notifications about the scheduled macOS update. |
+| `popoverFooter` | string | v2.0.0 | `Be aware that your Mac will automatically restart after the deadline. [Learn more...](https://support.apple.com/en-us/100100)` | Warning at the bottom of the popover. Supports Markdown links. |
+| `popoverTitle` | string | v2.0.0 | `macOS Update` | Title shown at the top of the popover displayed when the user clicks the menu bar icon. |
+| `popoverUpToDateMessage` | string | v2.0.0 | `Your Mac is up to date.` | Message displayed in the popover when the Mac is up to date. |
+| `popoverUpdateButton` | string | v2.0.0 | `Open Software Update` | Label of the button that takes the user to Software Update. |
+| `popupBody` | string | v2.0.0 | `An update to macOS $VERSION has been scheduled for $DATE.` | Message of the Scheduler popup. Supports `$VERSION`, `$DATE` and `$COUNTDOWN` variables. |
+| `popupCal1MondayHours` | string | v2.0.0 | `12,17` | Hours suggested on Monday, comma-separated from 0 to 23. `0,1,2,3` suggests 0h to 4h. Users can change their own schedule. |
+| `popupCal2TuesdayHours` | string | v2.0.0 | `12,17` | Hours suggested on Tuesday, comma-separated from 0 to 23. `0,1,2,3` suggests 0h to 4h. Users can change their own schedule. |
+| `popupCal3WednesdayHours` | string | v2.0.0 | `12,17` | Hours suggested on Wednesday, comma-separated from 0 to 23. `0,1,2,3` suggests 0h to 4h. Users can change their own schedule. |
+| `popupCal4ThursdayHours` | string | v2.0.0 | `12,17` | Hours suggested on Thursday, comma-separated from 0 to 23. `0,1,2,3` suggests 0h to 4h. Users can change their own schedule. |
+| `popupCal5FridayHours` | string | v2.0.0 | `12,17` | Hours suggested on Friday, comma-separated from 0 to 23. `0,1,2,3` suggests 0h to 4h. Users can change their own schedule. |
+| `popupCal6SaturdayHours` | string | v2.0.0 | *(empty)* | Hours suggested on Saturday, comma-separated from 0 to 23. `0,1,2,3` suggests 0h to 4h. Users can change their own schedule. |
+| `popupCal7SundayHours` | string | v2.0.0 | *(empty)* | Hours suggested on Sunday, comma-separated from 0 to 23. `0,1,2,3` suggests 0h to 4h. Users can change their own schedule. |
+| `popupEnabled` | boolean | v2.0.0 | `false` | Show the Scheduler popup at the start of each allowed hour, within `popupThresholdDays` of a managed update deadline. It waits while the mic or camera is in use, or while Keynote, PowerPoint, Canva, QuickTime Player, IINA or VLC is full screen, and shows within a minute once that ends (same allowed hour). Send Test Popup still works when it's off. |
+| `popupRescheduleButton` | string | v2.0.0 | `Remind Me` | Scheduler popup button that closes it and opens the Scheduler window. Escape does the same. |
+| `popupSchedulerHelp` | string | v2.0.0 | `Please select the times you are available to update your Mac.`<br>`You will get one popup reminder per selected hour.` | Instructions shown above the grid in the Scheduler window. |
+| `popupThresholdDays` | integer | v2.0.0 | `2` | Days remaining before the update deadline at which the Scheduler popup starts showing during allowed hours. It stops at the deadline, like notifications. (min: 0) |
+| `popupTitle` | string | v2.0.0 | `macOS Update` | Title of the Scheduler popup. |
+| `popupUpdateButton` | string.0 | v2.0 | `Update Now` | Default Scheduler popup button, opens Software Update. |
+| `showDockIcon` | boolean | v1.4.0 | `false` | Show the SUMB icon in the Dock when an update is available. |
+
 ### Application & Custom Settings
 File domain : `fr.jeremyb.sumb`
 
@@ -76,4 +113,5 @@ You will get one popup reminder per selected hour.</string>
 
 ```
 
-![Jamf Custom Settings](https://github.com/jeremy4971/sumb_public/blob/main/screenshots/custom_settings.png)
+### Scheduler
+.
