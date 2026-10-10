@@ -116,16 +116,13 @@ You will get one popup reminder per selected hour.</string>
 ### Scheduler
 SUMB can ask users to update during hours they choose. The weekly grid runs Monday to Sunday with one box per hour. Drag over boxes to select them: blue in the user's Scheduler window, green for suggested hours in Settings.
 
-**Suggested schedule.** Set it with a profile, which locks the grid, using the keys `popupCal1MondayHours` to `popupCal7SundayHours`. Each key lists hours separated by commas: `9,10,11,14,15` suggests 09h00>11h59h and 14h00>15h59. An empty string suggests nothing that day.
+**Suggested schedule:**
+Set it with a profile, which locks the grid, using the keys `popupCal1MondayHours` to `popupCal7SundayHours`. Each key lists hours separated by commas: `9,10,11,14,15` suggests 09h00>11h59h and 14h00>15h59. An empty string suggests nothing that day.
 
-**User schedule:** Users open the Scheduler window in two ways:
-- Inside the popup when it appears.
-- The calendar button in the menu bar popover.
-
+**User schedule:**
+Users open the Scheduler window in two ways: inside the popup when it appears, or the calendar button in the menu bar popover.
 Their schedule replaces the suggested one. Closing the window with nothing selected restores the suggested schedule. Customize the text above the grid with `popupSchedulerHelp`.
 
 **Popups:** They appear only when a managed update has a DDM deadline that is less than `popupThresholdDays` days away and not yet passed. They show at the start of each allowed hour, centered on every screen, and in front of all windows.
-- **Update Now** opens Software Update.
-- **Reschedule** opens the Scheduler window.
 
 **Notes:** Popups currently don't honor Focus Mode. However, they wait during virtual meetings (mic or camera in use), and full screen QuickTime, VLC, IINA, Keynote, PowerPoint or Canva presentations. Edge case : Google Slides outside of a virtual meeting is not supported.
