@@ -35,7 +35,7 @@ File domain: `fr.jeremyb.sumb`
 | `popupUpdateButton` | string.0 | v2.0 | `Update Now` | Label of the popup update button, opens Software Update. |
 | `showDockIcon` | boolean | v1.4.0 | `false` | Show the SUMB icon in the Dock when an update is available. |
 
-### Application & Custom Settings
+### Configuration Profile
 File domain : `fr.jeremyb.sumb`
 
 ```
