@@ -110,7 +110,6 @@ You will get one popup reminder per selected hour.</string>
 	<false/>
 </dict>
 </plist>
-
 ```
 
 ### Popup Scheduler
