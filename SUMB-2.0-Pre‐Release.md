@@ -15,7 +15,7 @@ File domain: `fr.jeremyb.sumb`
 | `notificationThresholdDays` | integer | v2.0.0 | `4` | Days remaining before the update deadline at which SUMB starts sending reminder notifications. (min: 0) |
 | `notificationTitle` | string | v2.0.0 | `Managed Update` | Title displayed in the reminder notification. Supports `$VERSION`, `$DATE` and `$COUNTDOWN` variables. |
 | `notificationsEnabled` | boolean | v1.0.0 | `false` | Allow SUMB to post reminder notifications about the scheduled macOS update. |
-| `popoverFooter` | string | v2.0.0 | `Be aware that your Mac will automatically restart after the deadline. [Learn more...](https://support.apple.com/en-us/100100)` | Warning at the bottom of the popover. Supports Markdown links. |
+| `popoverFooter` | string | v2.0.0 | *(empty)*| Warning at the bottom of the popover. Supports Markdown links: `[text](https://example.com)` |
 | `popoverTitle` | string | v2.0.0 | `macOS Update` | Title shown at the top of the popover. |
 | `popoverUpToDateMessage` | string | v2.0.0 | `Your Mac is up to date.` | Message displayed in the popover when the Mac is up to date. |
 | `popoverUpdateButton` | string | v2.0.0 | `Open Software Update` | Label of the button that takes the user to Software Update. |
@@ -70,7 +70,7 @@ File domain : `fr.jeremyb.sumb`
 	<key>notificationsEnabled</key>
 	<false/>
 	<key>popoverFooter</key>
-	<string>Be aware that your Mac will automatically restart after the deadline. [Learn more...](https://support.apple.com/en-us/100100)</string>
+	<string></string>
 	<key>popoverTitle</key>
 	<string>macOS Update</string>
 	<key>popoverUpToDateMessage</key>
