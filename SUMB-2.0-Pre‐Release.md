@@ -36,7 +36,8 @@ File domain: `fr.jeremyb.sumb`
 | `showDockIcon` | boolean | v1.4.0 | `false` | Show the SUMB icon in the Dock when an update is available. |
 
 ### Configuration Profile
-File domain : `fr.jeremyb.sumb`
+* File domain : `fr.jeremyb.sumb`
+* [Jamf JSON Manifest](https://github.com/jeremy4971/sumb_public/blob/02083cff8051ba4d15a325615ab443c8e7a26cb6/jamf_assets/json_manifest/fr.jeremyb.sumb.v2.json)
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
