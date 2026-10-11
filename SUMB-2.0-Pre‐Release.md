@@ -11,7 +11,7 @@ File domain: `fr.jeremyb.sumb`
 | `menubarSuffix` | string | v2.0.0 | `d` | Text placed after the number of days remaining (e.g. "j" in French, "t" in German). |
 | `notificationBody` | string | v2.0.0 | `An update to macOS $VERSION has been scheduled for $DATE.` | Body text of the reminder notification. Supports `$VERSION`, `$DATE` and `$COUNTDOWN` variables. |
 | `notificationIntervalMinutes` | integer | v2.0.0 | `120` | Time in minutes between two reminder notifications. (min: 1) |
-| `notificationSound` | string | v1.1.1 | *(empty)* | Alert sound, played with the notification and the popup reminder. Type only the filename with its extension, not the full path. Leave empty for the system default tone. Only files located in `/System/Library/Sounds` are supported (e.g., `Blow.aiff` `Sosumi.aiff` `Morse.aiff`). |
+| `notificationSound` | string | v1.1.1 | *(empty)* | Alert sound, played with the notification and the Scheduler popup. Type only the filename with its extension, not the full path. Leave empty for the system default tone. Only files located in `/System/Library/Sounds` are supported (e.g., `Blow.aiff` `Sosumi.aiff` `Morse.aiff`). |
 | `notificationThresholdDays` | integer | v2.0.0 | `4` | Days remaining before the update deadline at which SUMB starts sending reminder notifications. (min: 0) |
 | `notificationTitle` | string | v2.0.0 | `Managed Update` | Title displayed in the reminder notification. Supports `$VERSION`, `$DATE` and `$COUNTDOWN` variables. |
 | `notificationsEnabled` | boolean | v1.0.0 | `false` | Allow SUMB to post reminder notifications about the scheduled macOS update. |
@@ -19,7 +19,7 @@ File domain: `fr.jeremyb.sumb`
 | `popoverTitle` | string | v2.0.0 | `macOS Update` | Title shown at the top of the popover. |
 | `popoverUpToDateMessage` | string | v2.0.0 | `Your Mac is up to date.` | Message displayed in the popover when the Mac is up to date. |
 | `popoverUpdateButton` | string | v2.0.0 | `Open Software Update` | Label of the button that takes the user to Software Update. |
-| `popupBody` | string | v2.0.0 | `An update to macOS $VERSION has been scheduled for $DATE.` | Message of the popup reminder. Supports `$VERSION`, `$DATE` and `$COUNTDOWN` variables. |
+| `popupBody` | string | v2.0.0 | `An update to macOS $VERSION has been scheduled for $DATE.` | Message of the Scheduler popup. Supports `$VERSION`, `$DATE` and `$COUNTDOWN` variables. |
 | `popupCal1MondayHours` | string | v2.0.0 | `12,17` | Hours suggested on Monday, comma-separated from 0 to 23. `12,17` suggests 12h00 and 17h00. |
 | `popupCal2TuesdayHours` | string | v2.0.0 | `12,17` | Hours suggested on Tuesday, comma-separated from 0 to 23. `12,17` suggests 12h00 and 17h00. |
 | `popupCal3WednesdayHours` | string | v2.0.0 | `12,17` | Hours suggested on Wednesday, comma-separated from 0 to 23. `12,17` suggests 12h00 and 17h00. |
@@ -30,14 +30,14 @@ File domain: `fr.jeremyb.sumb`
 | `popupEnabled` | boolean | v2.0.0 | `false` | Show the popup reminder at the start of each allowed hour. |
 | `popupRescheduleButton` | string | v2.0.0 | `Remind Me` | Label of button that opens the Scheduler window. |
 | `popupSchedulerHelp` | string | v2.0.0 | `Please select the times you are available to update your Mac.`<br>`You will get one popup reminder per selected hour.` | Instructions shown above the grid in the Scheduler window. |
-| `popupThresholdDays` | integer | v2.0.0 | `2` | Days remaining before the update deadline at which the popup reminder starts showing. |
+| `popupThresholdDays` | integer | v2.0.0 | `2` | Days remaining before the update deadline at which the Scheduler popup starts showing. |
 | `popupTitle` | string | v2.0.0 | `macOS Update` | Title of the popup reminder. |
 | `popupUpdateButton` | string | v2.0.0 | `Update Now` | Label of the popup update button, opens Software Update. |
 | `showDockIcon` | boolean | v1.4.0 | `false` | Show the SUMB icon in the Dock when an update is available. |
 
 ### Configuration Profile
 * File domain : `fr.jeremyb.sumb`
-* [Jamf JSON Manifest](https://github.com/jeremy4971/sumb_public/blob/02083cff8051ba4d15a325615ab443c8e7a26cb6/jamf_assets/json_manifest/fr.jeremyb.sumb.v2.json)
+* [Jamf JSON Manifest](https://github.com/jeremy4971/sumb_public/blob/main/jamf_assets/json_manifest/fr.jeremyb.sumb.v2.json)
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
