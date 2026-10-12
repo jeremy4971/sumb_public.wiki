@@ -39,7 +39,7 @@ File domain: `fr.jeremyb.sumb`
 | `showDockIcon` | boolean | v1.4.0 | `false` | Show the SUMB icon in the Dock when an update is available. |
 
 
-### Application & Custom Settings
+### Configuration Profile
 File domain : `fr.jeremyb.sumb`
 
 ![Jamf Custom Settings](https://github.com/jeremy4971/sumb_public/blob/main/screenshots/custom_settings.png)
