@@ -163,7 +163,8 @@ Experimental. When the menu bar is full, SUMB can get hidden behind the notch. R
 
 ### Extension Attribute
 
-In Jamf, use this [Extension Attribute](https://github.com/jeremy4971/sumb_public/blob/main/jamf_assets/extension_attribute/scheduled_version_date.sh) to display a computer's update deadline.
+* [Enforced macOS version and date](https://github.com/jeremy4971/sumb_public/blob/main/jamf_assets/extension_attribute/scheduled_version_date.sh)
+* [User's schedule for popup reminders](https://github.com/jeremy4971/sumb_public/blob/main/jamf_assets/extension_attribute/user_scheduler.sh)
 
 ### Patch Definition
 
