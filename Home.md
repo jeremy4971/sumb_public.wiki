@@ -119,7 +119,7 @@ You will get one popup reminder per selected hour.</string>
 ```
 
 ### Popup Scheduler
-SUMB can ask users to update their macOS during hours they choose. The weekly grid runs Monday to Sunday with one box per hour. Drag over boxes to select them: green for suggested hours in Settings, blue in the user's Scheduler window.
+SUMB can ask users to update their macOS during hours they choose. The weekly grid runs Monday to Sunday with one box per hour. Drag over boxes to select them: green for suggested hours in Settings, blue in the user's scheduler window.
 
 <p align="left">
   <img src="https://github.com/user-attachments/assets/112f4bb9-7efc-4bcb-80f7-9d9fe1ca3a64" width="44%">
@@ -130,7 +130,7 @@ SUMB can ask users to update their macOS during hours they choose. The weekly gr
 Set it with a profile, which locks the grid, using the keys `popupCal1MondayHours` to `popupCal7SundayHours`. Each key lists hours separated by commas: `9,10,11,14,15` suggests 09h00>11h59h and 14h00>15h59.
 
 **User schedule:**
-Users open the Scheduler window in two ways: inside the popup when it appears, or the calendar button in the menu bar popover.
+Users open the Scheduler window in two ways: from the "Remind Me" button, inside the popup when it appears, or the calendar button in the menu bar popover.
 Their schedule replaces the suggested one. Closing the window with nothing selected restores the suggested schedule. Customize the text above the grid with `popupSchedulerHelp`.
 
 **Popups:** They appear only when a managed update has a DDM deadline not yet passed. They show at the start of each allowed hour, centered on every screen, and in front of all windows.
