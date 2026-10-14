@@ -122,8 +122,8 @@ You will get one popup reminder per selected hour.</string>
 SUMB can ask users to update their macOS during hours they choose. The weekly grid runs Monday to Sunday with one box per hour. Drag over boxes to select them: green for suggested hours in Settings, blue in the user's Scheduler window.
 
 <p align="left">
-  <img src="https://github.com/user-attachments/assets/112f4bb9-7efc-4bcb-80f7-9d9fe1ca3a64" width="39%">
-  <img src="https://github.com/user-attachments/assets/2c509fdb-6c60-4313-b28f-b44b1d7e0a36" width="45%">
+  <img src="https://github.com/user-attachments/assets/112f4bb9-7efc-4bcb-80f7-9d9fe1ca3a64" width="44%">
+  <img src="https://github.com/user-attachments/assets/2c509fdb-6c60-4313-b28f-b44b1d7e0a36" width="50%">
 </p>
 
 **Suggested schedule:**
