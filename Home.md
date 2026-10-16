@@ -187,12 +187,12 @@ Access the SUMB patch definition for Jamf Software Title Editor / Patch Manageme
 
 ### Jamf
 Schedule a DDM update in the Blueprints menu
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/1154a109-5bdb-40f4-aecb-d2eb3d10de1d" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/1154a109-5bdb-40f4-aecb-d2eb3d10de1d" />
 
 
 ### SimpleMDM
 Create a Managed Software Update profile
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/b54c1cbf-2ae2-4b11-bf6a-b34c3ec2d7e7" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/b54c1cbf-2ae2-4b11-bf6a-b34c3ec2d7e7" />
 
 
 ## Miscellaneous
