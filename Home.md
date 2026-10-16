@@ -124,6 +124,9 @@ You will get one popup reminder per selected hour.</string>
 ```
 
 ### Popup Scheduler
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/d7db7b60-e1d1-42fb-8c20-c02405b40952" />
+
 SUMB can ask users to update their macOS during hours they choose. The weekly grid runs Monday to Sunday with one box per hour. Drag over boxes to select them: green for suggested hours in Settings, blue in the user's scheduler window.
 
 <p align="left">
@@ -139,8 +142,6 @@ Users open the Scheduler window in two ways: from the "Remind Me" button, inside
 Their schedule replaces the suggested one. Closing the window with nothing selected restores the suggested schedule. Customize the text above the grid with `popupSchedulerHelp`.
 
 **Popups:** They appear only when a managed update has a DDM deadline not yet passed. They show at the start of each allowed hour, centered on every screen, and in front of all windows.
-
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/d7db7b60-e1d1-42fb-8c20-c02405b40952" />
 
 **Notes:** Popups currently don't honor Focus Mode. However, they wait during virtual meetings (mic or camera in use), and full screen QuickTime, VLC, IINA, Keynote, PowerPoint or Canva presentations. Edge case : Google Slides outside of a virtual meeting is not supported.
 
