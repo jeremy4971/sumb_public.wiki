@@ -46,7 +46,8 @@ File domain: `fr.jeremyb.sumb`
 ### Configuration Profile
 File domain : `fr.jeremyb.sumb`
 
-![Jamf Custom Settings](https://github.com/jeremy4971/sumb_public/blob/main/screenshots/custom_settings.png)
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/091e5c29-b457-4b4b-acb8-4eeec1d6cc23" />
+
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -155,7 +156,8 @@ To suppress this prompt and programmatically allow SUMB's notifications, you nee
 
 To suppress this dialog, allow Team ID `73MS2PM6D7` in your MDM. This will prevent users from disabling the LaunchAgent.
 
-![Jamf Login Items](https://github.com/jeremy4971/sumb_public/blob/main/screenshots/managed_login_item.png)
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/5b9a933a-8cc0-4149-ba30-a239f664157d" />
+
 
 ### Hide notch
 Experimental. When the menu bar is full, SUMB can get hidden behind the notch. Run the following command to reduce your display resolution and restore the entire menu bar. There is intentionally no managed key for this setting.
@@ -185,11 +187,14 @@ Access the SUMB patch definition for Jamf Software Title Editor / Patch Manageme
 
 ### Jamf
 Schedule a DDM update in the Blueprints menu
-![Blueprint](https://github.com/jeremy4971/sumb_public/blob/main/screenshots/jamf-blueprint3.png)
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/1154a109-5bdb-40f4-aecb-d2eb3d10de1d" />
+
 
 ### SimpleMDM
 Create a Managed Software Update profile
 ![DDM update on SimpleMDM](https://github.com/jeremy4971/sumb_public/blob/main/screenshots/simplemdm_ddm.png)
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/b54c1cbf-2ae2-4b11-bf6a-b34c3ec2d7e7" />
+
 
 ## Miscellaneous
 
