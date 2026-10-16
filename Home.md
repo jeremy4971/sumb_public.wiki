@@ -207,7 +207,6 @@ Create a Managed Software Update profile
 CURRENT_USER=$(stat -f %Su /dev/console)
 defaults delete "/Users/$CURRENT_USER/Library/Preferences/fr.jeremyb.sumb.plist" schedulerHours
 killall -9 "SUMB"
-
 ```
 
 ### Uninstall SUMB
