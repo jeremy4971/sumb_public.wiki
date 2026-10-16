@@ -149,7 +149,7 @@ Their schedule replaces the suggested one. Closing the window with nothing selec
 
 To suppress this prompt and programmatically allow SUMB's notifications, you need to manage the bundle ID `fr.jeremyb.sumb` in your MDM. I recommend setting the alert banner type to **Persistent** to ensure end users do not miss the reminders.
 
-<img width="800" alt="Jamf Managed Notification" src="https://github.com/jeremy4971/sumb_public/blob/main/screenshots/managed_notification.png" />
+<img width="600" alt="Jamf Managed Notification" src="https://github.com/jeremy4971/sumb_public/blob/main/screenshots/managed_notification.png" />
 
 ### Managed Login Item (LaunchAgent)
 <img width="300" alt="login-item" src="https://github.com/user-attachments/assets/d8d721bb-36fe-4316-8a87-f66c2d6a7444" />
@@ -192,7 +192,6 @@ Schedule a DDM update in the Blueprints menu
 
 ### SimpleMDM
 Create a Managed Software Update profile
-![DDM update on SimpleMDM](https://github.com/jeremy4971/sumb_public/blob/main/screenshots/simplemdm_ddm.png)
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/b54c1cbf-2ae2-4b11-bf6a-b34c3ec2d7e7" />
 
 
