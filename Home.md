@@ -146,7 +146,7 @@ Their schedule replaces the suggested one. Closing the window with nothing selec
 **Notes:** Popups currently don't honor Focus Mode. However, they wait during virtual meetings (mic or camera in use), and full screen QuickTime, VLC, IINA, Keynote, PowerPoint or Canva presentations. Edge case : Google Slides outside of a virtual meeting is not supported.
 
 ### Managed Notification
-<img width="382" height="101" alt="notification-tcc" src="https://github.com/user-attachments/assets/80d5a4d4-5b69-44c1-86f8-f7708aa159d7" />
+<img width="382" alt="notification-tcc" src="https://github.com/user-attachments/assets/80d5a4d4-5b69-44c1-86f8-f7708aa159d7" />
 
 To suppress this prompt and programmatically allow SUMB's notifications, you need to manage the bundle ID `fr.jeremyb.sumb` in your MDM. I recommend setting the alert banner type to **Persistent** to ensure end users do not miss the reminders.
 
