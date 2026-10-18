@@ -57,7 +57,7 @@ sudo launchctl bootstrap gui/$USER_ID /Library/LaunchAgents/fr.jeremyb.sumb.plis
 ```
 
 ### Do you accept feature requests?
-You're welcome to suggest ideas! Just keep in mind that I maintain this app for free in my spare time (and actually pay out-of-pocket for Apple certificates). As a result, I only implement features that fit my own needs or make sense for the overall direction of the app.
+You're welcome to suggest ideas! Just keep in mind that I maintain this app for free in my spare time (and actually pay out-of-pocket for Apple certificates). As a result, I only implement features that fit my own needs.
 
 ### Will this project be maintained in the future?
 
