@@ -56,6 +56,9 @@ sudo launchctl bootstrap gui/$USER_ID /Library/LaunchAgents/fr.jeremyb.sumb.plis
 
 ```
 
+### Do you accept feature requests?
+You're welcome to suggest ideas! Just keep in mind that I maintain this app for free in my spare time (and actually pay out-of-pocket for Apple certificates). As a result, I only implement features that fit my own needs or make sense for the overall direction of the app.
+
 ### Will this project be maintained in the future?
 
 As long as I rely on SUMB for my own fleet management, I will maintain it. Note that I’m quite happy with how the app looks and functions right now. I don't see any new features worth adding that wouldn't just overcomplicate things for the sake of customizability. For the next few months, I'll just be sticking to bug fixes.
@@ -63,6 +66,3 @@ As long as I rely on SUMB for my own fleet management, I will maintain it. Note 
 ### My security team is reluctant to deploy this.
 
 You can share [this security notice](https://github.com/jeremy4971/sumb_public?tab=security-ov-file#security-practices) with them. It summarizes what SUMB does and does not do from a technical and permissions perspective.
-
-### Do you accept feature requests?
-You're welcome to suggest ideas! Just keep in mind that I maintain this app for free in my spare time (and actually pay out-of-pocket for Apple certificates). As a result, I only implement features that fit my own needs or make sense for the overall direction of the app.
