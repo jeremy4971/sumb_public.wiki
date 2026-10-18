@@ -174,7 +174,7 @@ Experimental. When the menu bar is full, SUMB can get hidden behind the notch. R
 ### Extension Attribute
 
 * [Enforced macOS version and date](https://github.com/jeremy4971/sumb_public/blob/main/jamf_assets/extension_attribute/scheduled_version_date.sh)
-* [user's own  popup scheduler grid](https://github.com/jeremy4971/sumb_public/blob/main/jamf_assets/extension_attribute/user_scheduler.sh)
+* [User's own  popup scheduler grid](https://github.com/jeremy4971/sumb_public/blob/main/jamf_assets/extension_attribute/user_scheduler.sh)
 
 ### Patch Definition
 
