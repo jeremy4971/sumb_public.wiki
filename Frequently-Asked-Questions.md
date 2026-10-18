@@ -37,7 +37,10 @@ Persistent alert banners cannot be enabled programmatically by an app on macOS. 
 
 ![notification settings](https://github.com/jeremy4971/sumb_public/blob/main/screenshots/notification-settings.png)
 
-### I can't quit the app; it keeps reappearing in the menu bar.
+### Could you add an option to hide the Quit action in the context menu?
+I originally planned to add it, but since I’m aiming for Custom App Store (VPP) compatibility down the road, Apple's guidelines actually require an explicit Quit button.
+
+### I can't quit the app, it keeps reappearing in the menu bar.
 
 SUMB is managed by a LaunchAgent that automatically restarts the app if closed. To stop or restart the application for testing or maintenance, use the following commands to unload or load the agent :
 
@@ -55,8 +58,11 @@ sudo launchctl bootstrap gui/$USER_ID /Library/LaunchAgents/fr.jeremyb.sumb.plis
 
 ### Will this project be maintained in the future?
 
-Yes. As long as I rely on SUMB for my own fleet management, I will actively maintain and update it.
+As long as I rely on SUMB for my own fleet management, I will maintain it. Note that I’m quite happy with how the app looks and functions right now. I don't see any new features worth adding that wouldn't just overcomplicate things for the sake of customizability. For the next few months, I'll just be sticking to bug fixes.
 
 ### My security team is reluctant to deploy this.
 
 You can share [this security notice](https://github.com/jeremy4971/sumb_public?tab=security-ov-file#security-practices) with them. It summarizes what SUMB does and does not do from a technical and permissions perspective.
+
+### Do you accept feature requests?
+You're welcome to suggest ideas! Just keep in mind that I maintain this app for free in my spare time (and actually pay out-of-pocket for Apple certificates). As a result, I only implement features that fit my own needs or make sense for the overall direction of the app.
