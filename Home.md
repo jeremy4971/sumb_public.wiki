@@ -55,6 +55,8 @@ File domain : `fr.jeremyb.sumb`
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>demoMode</key>
+	<false/>
 	<key>hideIconWhenUpToDate</key>
 	<false/>
 	<key>hideSettings</key>
