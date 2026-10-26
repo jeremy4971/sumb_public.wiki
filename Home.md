@@ -9,6 +9,7 @@ Use the pre-configured .mobileconfig ([MDM version](https://github.com/jeremy497
 File domain: `fr.jeremyb.sumb`
 | Key | Type | Introduced in | Default | Description |
 |---|---|---|---|---|
+| `demoMode` | boolean | v2.0.2 | `false` | Lock the Demo mode. Set it to `false` to keep users from turning it on. |
 | `hideIconWhenUpToDate` | boolean | v1.0.0 | `false` | Remove the SUMB icon from the menu bar when the Mac is up to date. |
 | `hideSettings` | boolean | v2.0.0 | `false` | Hide the Settings menu. Holding Option while right-clicking the menu bar icon still reveals it, as does relaunching SUMB.app. |
 | `ignoreAppleUpdateChannel` | boolean | v1.0.3 | `false` | Ignore updates from the standard Apple software update channel; only take managed update declarations (DDM) into account. |
