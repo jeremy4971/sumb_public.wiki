@@ -16,14 +16,15 @@ File domain: `fr.jeremyb.sumb`
 | `hideIconWhenUpToDate` | boolean | v1.0.0 | `false` | Remove the SUMB icon from the menu bar when the Mac is up to date. |
 | `hideSettings` | boolean | v2.0.0 | `false` | Hide the Settings menu. Holding Option while right-clicking the menu bar icon still reveals it, as does relaunching SUMB.app. |
 | `ignoreAppleUpdateChannel` | boolean | v1.0.3 | `false` | Ignore updates from the standard Apple software update channel; only take managed update declarations (DDM) into account. |
+| `showDockIcon` | boolean | v1.4.0 | `false` | Show the SUMB icon in the Dock when an update is available. |
 
 #### Menubar
 | Key | Type | Introduced in | Default | Description |
 |---|---|---|---|---|
 | `menubarDotBlinkingThresholdDays` | integer | v2.0.0 | `2` | Number of days before the update deadline at which the red dot on the menu bar icon starts blinking. `0` turns blinking off. |
 | `menubarPrefix` | string | v2.0.0 | *(empty)* | Text placed before the number of days remaining in the menu bar countdown.  E.g., `D-`. |
-| `menubarPreparingMessage` | string | v2.0.0 | `Preparing update...` | Text shown in the menu bar while the update is being prepared. |
 | `menubarSuffix` | string | v2.0.0 | `d` | Text placed after the number of days remaining (e.g. `j` in French, `t` in German). |
+| `menubarPreparingMessage` | string | v2.0.0 | `Preparing update...` | Text shown in the menu bar while the update is being prepared. |
 
 #### Notification
 | Key | Type | Introduced in | Default | Description |
@@ -52,7 +53,6 @@ File domain: `fr.jeremyb.sumb`
 | `popupThresholdDays` | integer | v2.0.0 | `2` | Days remaining before the update deadline at which the Scheduler popup starts showing. |
 | `popupTitle` | string | v2.0.0 | `macOS Update` | Title of the popup reminder. |
 | `popupUpdateButton` | string | v2.0.0 | `Update Now` | Label of the popup update button, opens Software Update. |
-| `showDockIcon` | boolean | v1.4.0 | `false` | Show the SUMB icon in the Dock when an update is available. |
 
 
 ### Configuration Profile
@@ -203,12 +203,12 @@ Access the SUMB patch definition for Jamf Software Title Editor / Patch Manageme
 ## Declarative Device Management (DDM)
 
 ### Jamf
-Schedule a DDM update in the Blueprints menu
+Schedule a DDM update in the Blueprints menu  
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/1154a109-5bdb-40f4-aecb-d2eb3d10de1d" />
 
 
 ### SimpleMDM
-Create a Managed Software Update profile
+Create a Managed Software Update profile  
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/b54c1cbf-2ae2-4b11-bf6a-b34c3ec2d7e7" />
 
 
