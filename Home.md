@@ -1,7 +1,13 @@
 ## Managed Settings with a Configuration Profile
-Use the pre-configured .mobileconfig ([MDM version](https://github.com/jeremy4971/sumb_public/blob/main/configuration_profile/SUMB_Settings_Full.mobileconfig) · [Local version](https://github.com/jeremy4971/sumb_public/blob/main/configuration_profile/SUMB_Settings_Light.mobileconfig)), the [JSON manifest for Jamf](https://github.com/jeremy4971/sumb_public/blob/main/jamf_assets/json_manifest/fr.jeremyb.sumb.v2.json) ([documentation](https://developer.jamf.com/jamf-pro/docs/application-custom-settings#jamf-pro)), or manually configure your MDM using the settings below. Everything is also configurable right in the UI. Once you’re happy with your settings, click `Copy settings to clipboard` in the General tab, then paste the XML code into a .plist file.
+Choose your preferred method below :
+* A managed [plist payload](https://github.com/jeremy4971/sumb_public/wiki#configuration-profile).
+* A pre-configured .mobileconfig : [MDM version](https://github.com/jeremy4971/sumb_public/blob/main/configuration_profile/SUMB_Settings_Full.mobileconfig) · [Local version](https://github.com/jeremy4971/sumb_public/blob/main/configuration_profile/SUMB_Settings_Light.mobileconfig).
+* A [JSON schema manifest](https://github.com/jeremy4971/sumb_public/blob/main/jamf_assets/json_manifest/fr.jeremyb.sumb.v2.json) for Jamf : [Documentation](https://developer.jamf.com/jamf-pro/docs/application-custom-settings#jamf-pro).
 
-<img width="500" alt="copy-settings" src="https://github.com/user-attachments/assets/4d42736d-af7c-4395-9136-80068a3d3790" />
+Everything is also configurable right in the GUI. Once you’re happy with your settings, use the `Copy settings` buttons.
+
+<img width="500" alt="sumb-copy" src="https://github.com/user-attachments/assets/da324437-2dcc-477e-94bc-c6cffaea2676" />
+
 
 
 
