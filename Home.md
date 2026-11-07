@@ -1,3 +1,7 @@
+## Requirements
+* macOS 15 or later
+* Apple Silicon or Intel
+
 ## Managed Settings with a Configuration Profile
 Choose your preferred method below :
 * A managed [plist payload](https://github.com/jeremy4971/sumb_public/wiki#configuration-profile).
