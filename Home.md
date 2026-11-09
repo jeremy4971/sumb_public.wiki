@@ -1,7 +1,7 @@
 ## Requirements
 * macOS 15 or later
 * Apple Silicon or Intel
-* Any MDM supporting enforced update via Declarative Device Management (DDM)
+* Any MDM supporting enforced updates via Declarative Device Management (DDM)
 
 ## Managed Settings with a Configuration Profile
 Choose your preferred method below :
