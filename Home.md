@@ -1,6 +1,7 @@
 ## Requirements
 * macOS 15 or later
 * Apple Silicon or Intel
+* Any MDM supporting enforced update via Declarative Device Management (DDM)
 
 ## Managed Settings with a Configuration Profile
 Choose your preferred method below :
@@ -148,10 +149,9 @@ You will get one popup reminder per selected hour.</string>
 ```
 
 ### Popup Scheduler
+My vision for the popup reminder is to keep it super concise, ideally 1 to 3 sentences max, then I put the deeper details in Slack or a KB article.
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/d7db7b60-e1d1-42fb-8c20-c02405b40952" />
-
-My vision for the popup reminder is to keep it super concise, ideally 1 to 3 sentences max, then I put the deeper details in Slack or a KB article.
 
 <p align="left">
   <img src="https://github.com/user-attachments/assets/112f4bb9-7efc-4bcb-80f7-9d9fe1ca3a64" width="44%">
