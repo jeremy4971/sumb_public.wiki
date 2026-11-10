@@ -37,9 +37,6 @@ Persistent alert banners cannot be enabled programmatically by an app on macOS. 
 
 ![notification settings](https://github.com/jeremy4971/sumb_public/blob/main/screenshots/notification-settings.png)
 
-### Could you add an option to hide the Quit action in the context menu?
-While I originally planned to offer this option, keeping an explicit Quit button adheres to Apple guidelines and ensures users can reliably force-close the app if it ever experiences issues.
-
 ### I can't quit the app, it keeps reappearing in the menu bar.
 
 SUMB is managed by a LaunchAgent that automatically restarts the app if closed. To stop or restart the application for testing or maintenance, use the following commands to unload or load the agent :
@@ -55,6 +52,9 @@ sudo launchctl bootout gui/$USER_ID /Library/LaunchAgents/fr.jeremyb.sumb.plist
 sudo launchctl bootstrap gui/$USER_ID /Library/LaunchAgents/fr.jeremyb.sumb.plist
 
 ```
+
+### Could you add an option to hide the Quit action in the context menu?
+While I originally planned to offer this option, keeping an explicit Quit button adheres to Apple guidelines and ensures users can reliably restart the app if it ever experiences issues.
 
 ### Will this project be maintained in the future?
 
