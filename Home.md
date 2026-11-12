@@ -30,7 +30,7 @@ File domain: `fr.jeremyb.sumb`
 | `showDockIcon` | boolean | v1.4.0 | `false` | Show the SUMB icon in the Dock when an update is available. |
 | `notificationSound` | string | v1.1.1 | *(empty)* | Alert sound played with the notification and the popup reminder. Only files located in `/System/Library/Sounds` are supported. Type only the filename with its extension, not the full path (e.g., `Blow.aiff` `Sosumi.aiff` `Morse.aiff`). Leave empty for the system default tone. |
 
-#### Menubar
+#### Menubar & Popover
 <img height="150" alt="image" src="https://github.com/user-attachments/assets/1743e858-4772-4bf6-96e4-8adc79c6d40c" />
 
 | Key | Type | Introduced in | Default | Description |
