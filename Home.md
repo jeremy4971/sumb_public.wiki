@@ -28,6 +28,7 @@ File domain: `fr.jeremyb.sumb`
 | `hideSettings` | boolean | v2.0.0 | `false` | Hide the Settings menu. Holding Option while right-clicking the menu bar icon still reveals it, as does relaunching SUMB.app. |
 | `ignoreAppleUpdateChannel` | boolean | v1.0.3 | `false` | Ignore updates from the standard Apple software update channel; only take managed update declarations (DDM) into account. |
 | `showDockIcon` | boolean | v1.4.0 | `false` | Show the SUMB icon in the Dock when an update is available. |
+| `notificationSound` | string | v1.1.1 | *(empty)* | Alert sound played with the notification and the popup reminder. Only files located in `/System/Library/Sounds` are supported. Type only the filename with its extension, not the full path (e.g., `Blow.aiff` `Sosumi.aiff` `Morse.aiff`). Leave empty for the system default tone. |
 
 #### Menubar
 <img height="150" alt="image" src="https://github.com/user-attachments/assets/1743e858-4772-4bf6-96e4-8adc79c6d40c" />
@@ -52,7 +53,6 @@ File domain: `fr.jeremyb.sumb`
 | `notificationsEnabled` | boolean | v1.0.0 | `false` | Allow SUMB to post reminder notifications about the scheduled macOS update. |
 | `notificationBody` | string | v2.0.0 | `An update to macOS $VERSION has been scheduled for $DATE.` | Body text of the reminder notification. Supports `$VERSION`, `$DATE` and `$COUNTDOWN` variables. |
 | `notificationIntervalMinutes` | integer | v2.0.0 | `120` | Time in minutes between two reminder notifications. (min: 1) |
-| `notificationSound` | string | v1.1.1 | *(empty)* | Alert sound played with the notification and the popup reminder. Only files located in `/System/Library/Sounds` are supported. Type only the filename with its extension, not the full path (e.g., `Blow.aiff` `Sosumi.aiff` `Morse.aiff`). Leave empty for the system default tone. |
 | `notificationThresholdDays` | integer | v2.0.0 | `4` | Days remaining before the update deadline at which SUMB starts sending reminder notifications. (min: 0) |
 | `notificationTitle` | string | v2.0.0 | `Managed Update` | Title displayed in the reminder notification. Supports `$VERSION`, `$DATE` and `$COUNTDOWN` variables. |
 
