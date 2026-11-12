@@ -32,6 +32,10 @@ File domain: `fr.jeremyb.sumb`
 #### Menubar
 | Key | Type | Introduced in | Default | Description |
 |---|---|---|---|---|
+| `popoverFooter` | string | v2.0.0 | *(empty)*| Warning at the bottom of the popover. Supports Markdown links: `[text](https://example.com)` |
+| `popoverTitle` | string | v2.0.0 | `macOS Update` | Title shown at the top of the popover. |
+| `popoverUpToDateMessage` | string | v2.0.0 | `Your Mac is up to date.` | Message displayed in the popover when the Mac is up to date. |
+| `popoverUpdateButton` | string | v2.0.0 | `Open Software Update` | Label of the button that takes the user to Software Update. |
 | `menubarDotBlinkingThresholdDays` | integer | v2.0.0 | `2` | Number of days before the update deadline at which the red dot on the menu bar icon starts blinking. `0` turns blinking off. |
 | `menubarPrefix` | string | v2.0.0 | *(empty)* | Text placed before the number of days remaining in the menu bar countdown.  E.g., `D-`. |
 | `menubarSuffix` | string | v2.0.0 | `d` | Text placed after the number of days remaining (e.g. `j` in French, `t` in German). |
