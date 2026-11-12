@@ -30,6 +30,8 @@ File domain: `fr.jeremyb.sumb`
 | `showDockIcon` | boolean | v1.4.0 | `false` | Show the SUMB icon in the Dock when an update is available. |
 
 #### Menubar
+<img height="150" alt="image" src="https://github.com/user-attachments/assets/1743e858-4772-4bf6-96e4-8adc79c6d40c" />
+
 | Key | Type | Introduced in | Default | Description |
 |---|---|---|---|---|
 | `popoverFooter` | string | v2.0.0 | *(empty)*| Warning at the bottom of the popover. Supports Markdown links: `[text](https://example.com)` |
@@ -42,6 +44,9 @@ File domain: `fr.jeremyb.sumb`
 | `menubarPreparingMessage` | string | v2.0.0 | `Preparing update...` | Text shown in the menu bar while the update is being prepared. |
 
 #### Notification
+<img height="91" alt="notif-v2" src="https://github.com/user-attachments/assets/798c9558-55d0-4ec7-85d9-95ba618d7911" />
+
+
 | Key | Type | Introduced in | Default | Description |
 |---|---|---|---|---|
 | `notificationsEnabled` | boolean | v1.0.0 | `false` | Allow SUMB to post reminder notifications about the scheduled macOS update. |
@@ -52,6 +57,8 @@ File domain: `fr.jeremyb.sumb`
 | `notificationTitle` | string | v2.0.0 | `Managed Update` | Title displayed in the reminder notification. Supports `$VERSION`, `$DATE` and `$COUNTDOWN` variables. |
 
 #### Popup
+<img height="150" alt="image" src="https://github.com/user-attachments/assets/c0d247e1-6b21-437f-90a0-8b616c2e3c0a" />
+
 | Key | Type | Introduced in | Default | Description |
 |---|---|---|---|---|
 | `popupEnabled` | boolean | v2.0.0 | `false` | Allow SUMB to post popup reminders about the scheduled macOS update. |
