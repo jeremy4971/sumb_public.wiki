@@ -64,7 +64,7 @@ File domain: `fr.jeremyb.sumb`
 |---|---|---|---|---|
 | `popupEnabled` | boolean | v2.0.0 | `false` | Allow SUMB to post popup reminders about the scheduled macOS update. |
 | `popupTitle` | string | v2.0.0 | `macOS Update` | Title of the popup reminder. |
-| `popupBody` | string | v2.0.0 | `An update to macOS $VERSION has been scheduled for $DATE.` | Message of the Scheduler popup. Supports `$VERSION`, `$DATE` and `$COUNTDOWN` variables. |
+| `popupBody` | string | v2.0.0 | `An update to macOS $VERSION has been scheduled for $DATE.` | Message of the popup reminder. Supports `$VERSION`, `$DATE` and `$COUNTDOWN` variables. |
 | `popupUpdateButton` | string | v2.0.0 | `Update Now` | Label of the popup update button, opens Software Update. |
 | `popupRescheduleButton` | string | v2.0.0 | `Remind Me` | Label of button that opens the Scheduler window. |
 | `popupCal1MondayHours` | string | v2.0.0 | `12,17` | Hours suggested on Monday, comma-separated from 0 to 23. `12,17` suggests 12h00 and 17h00. |
