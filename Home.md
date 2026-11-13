@@ -75,7 +75,7 @@ File domain: `fr.jeremyb.sumb`
 | `popupCal6SaturdayHours` | string | v2.0.0 | *(empty)* | Hours suggested on Saturday, comma-separated from 0 to 23. |
 | `popupCal7SundayHours` | string | v2.0.0 | *(empty)* | Hours suggested on Sunday, comma-separated from 0 to 23. |
 | `popupSchedulerHelp` | string | v2.0.0 | `Please select the times you are available to update your Mac.`<br>`You will get one popup reminder per selected hour.` | Instructions shown above the grid in the Scheduler window. |
-| `popupThresholdDays` | integer | v2.0.0 | `2` | Days remaining before the update deadline at which the Scheduler popup starts showing. |
+| `popupThresholdDays` | integer | v2.0.0 | `2` | Days remaining before the update deadline at which the popup reminder starts showing. |
 
 
 ### Configuration Profile
