@@ -96,6 +96,8 @@ File domain : `fr.jeremyb.sumb`
 	<false/>
 	<key>hideSettings</key>
 	<false/>
+	<key>hideStatus</key>
+	<false/>
 	<key>ignoreAppleUpdateChannel</key>
 	<false/>
 	<key>menubarDotBlinkingThresholdDays</key>
