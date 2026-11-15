@@ -32,7 +32,7 @@ File domain: `fr.jeremyb.sumb`
 | `notificationSound` | string | v1.1.1 | *(empty)* | Alert sound played with the notification and the popup reminder. Only files located in `/System/Library/Sounds` are supported. Type only the filename with its extension, not the full path (e.g., `Blow.aiff` `Sosumi.aiff` `Morse.aiff`). Leave empty for the system default tone. |
 
 #### Menubar & Popover
-<img height="150" alt="image" src="https://github.com/user-attachments/assets/1743e858-4772-4bf6-96e4-8adc79c6d40c" />
+<img height="150" alt="sumb-2 1 0" src="https://github.com/user-attachments/assets/85a7c9f5-bb2d-4991-996b-75d32ce105db" />
 
 | Key | Type | Introduced in | Default | Description |
 |---|---|---|---|---|
