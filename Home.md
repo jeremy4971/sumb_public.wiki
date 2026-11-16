@@ -8,6 +8,7 @@ Choose your preferred method below :
 * A managed [plist payload](https://github.com/jeremy4971/sumb_public/wiki#configuration-profile).
 * A pre-configured .mobileconfig : [MDM version](https://github.com/jeremy4971/sumb_public/blob/main/configuration_profile/SUMB_Settings_Full.mobileconfig) · [Local version](https://github.com/jeremy4971/sumb_public/blob/main/configuration_profile/SUMB_Settings_Light.mobileconfig).
 * A [JSON schema manifest](https://github.com/jeremy4971/sumb_public/blob/main/jamf_assets/json_manifest/fr.jeremyb.sumb.v2.json) for Jamf : [Documentation](https://developer.jamf.com/jamf-pro/docs/application-custom-settings#jamf-pro).
+* With [iMazing Profile Editor](https://imazing.com/profile-editor)
 
 Everything is also configurable right in the GUI. Once you’re happy with your settings, use the `Copy settings` buttons.
 
