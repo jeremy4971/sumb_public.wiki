@@ -25,9 +25,7 @@ File domain: `fr.jeremyb.sumb`
 | Key | Type | Introduced in | Default | Description |
 |---|---|---|---|---|
 | `demoMode` | boolean | v2.0.2 | `false` | Lock the Demo mode. Set it to `false` to keep users from turning it on. |
-| `hideIconWhenUpToDate` | boolean | v1.0.0 | `false` | Remove the SUMB icon from the menu bar when the Mac is up to date. |
 | `hideSettings` | boolean | v2.0.0 | `false` | Hide the Settings menu. Holding Option while right-clicking the menu bar icon still reveals it, as does relaunching SUMB.app. |
-| `hideStatus` | boolean | v2.1.0 | `false` | Hide the download and disk space status in the popover. |
 | `ignoreAppleUpdateChannel` | boolean | v1.0.3 | `false` | Ignore updates from the standard Apple software update channel; only take managed update declarations (DDM) into account. |
 | `showDockIcon` | boolean | v1.4.0 | `false` | Show the SUMB icon in the Dock when an update is available. |
 | `notificationSound` | string | v1.1.1 | *(empty)* | Alert sound played with the notification and the popup reminder. Only files located in `/System/Library/Sounds` are supported. Type only the filename with its extension, not the full path (e.g., `Blow.aiff` `Sosumi.aiff` `Morse.aiff`). Leave empty for the system default tone. |
@@ -45,6 +43,8 @@ File domain: `fr.jeremyb.sumb`
 | `menubarPrefix` | string | v2.0.0 | *(empty)* | Text placed before the number of days remaining in the menu bar countdown.  E.g., `D-`. |
 | `menubarSuffix` | string | v2.0.0 | `d` | Text placed after the number of days remaining (e.g. `j` in French, `t` in German). |
 | `menubarPreparingMessage` | string | v2.0.0 | `Preparing update...` | Text displayed in the menu bar once the enforcement deadline has passed. |
+| `hideStatus` | boolean | v2.1.0 | `false` | Hide the download and disk space status in the popover. |
+| `hideIconWhenUpToDate` | boolean | v1.0.0 | `false` | Remove the SUMB icon from the menu bar when the Mac is up to date. |
 
 #### Notification
 <img height="91" alt="notif-v2" src="https://github.com/user-attachments/assets/798c9558-55d0-4ec7-85d9-95ba618d7911" />
