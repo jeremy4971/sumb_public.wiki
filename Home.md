@@ -248,6 +248,7 @@ sumb)
     blockingProcesses=( NONE )
     ;;
 ```
+
 ### Reset user's reminder schedule
 
 ```
