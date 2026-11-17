@@ -235,7 +235,7 @@ Create a Managed Software Update profile
 
 ## Miscellaneous
 
-### Installomator
+### Installomator / Auto Update
 To install SUMB and keep it automatically updated, add the following label to [Installomator.sh](https://github.com/Installomator/Installomator). A pull request is pending to be merged into the official script.
 ```
 sumb)
