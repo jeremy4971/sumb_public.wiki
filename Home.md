@@ -249,6 +249,8 @@ sumb)
     ;;
 ```
 
+<img height="500" alt="installomator-sumb" src="https://github.com/user-attachments/assets/61dd9283-e384-4ae4-b309-c2d0d7dba641" />
+
 ### Reset user's reminder schedule
 
 ```
