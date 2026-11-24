@@ -215,7 +215,10 @@ Experimental. When the menu bar is full, SUMB can get hidden behind the notch. R
 
 ### Patch Definition
 
-Access the SUMB patch definition for Jamf Software Title Editor [here](https://github.com/jeremy4971/sumb_public/blob/main/jamf_assets/software_title_editor/SUMB.json) ([documentation](https://learn.jamf.com/r/en-US/title-editor/Title_Editor_Documentation)). You can also add my custom patch source to your Jamf Pro server. Please note that this is still experimental. Read the [How-to guide](https://learn.jamf.com/r/en-US/jamf-pro-documentation-11.31.0/Adding_a_Patch_External_Source_to_Jamf_Pro?content-lang=en-US) for setup instructions.
+Access the SUMB patch definition for Jamf Software Title Editor [here](https://github.com/jeremy4971/sumb_public/blob/main/jamf_assets/software_title_editor/SUMB.json) ([documentation](https://learn.jamf.com/r/en-US/title-editor/Title_Editor_Documentation)). 
+
+#### Patch Management (Jamf Pro)
+You can also add my custom patch source to your Jamf Pro server. Please note that this is still experimental. Read the [How-to guide](https://learn.jamf.com/r/en-US/jamf-pro-documentation-11.31.0/Adding_a_Patch_External_Source_to_Jamf_Pro?content-lang=en-US) for setup instructions.
 
 * Host: `patch.jeremyb.fr`
 * Port: `443`
