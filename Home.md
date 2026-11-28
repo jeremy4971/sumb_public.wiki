@@ -42,7 +42,7 @@ File domain: `fr.jeremyb.sumb`
 | `menubarDotBlinkingThresholdDays` | integer | v2.0.0 | `2` | Number of days before the update deadline at which the red dot on the menu bar icon starts blinking. `0` turns blinking off. |
 | `menubarPrefix` | string | v2.0.0 | *(empty)* | Text placed before the number of days remaining in the menu bar countdown.  E.g., `D-`. |
 | `menubarSuffix` | string | v2.0.0 | `d` | Text placed after the number of days remaining (e.g. `j` in French, `t` in German). |
-| `menubarPreparingMessage` | string | v2.0.0 | `Preparing update...` | Text displayed in the menu bar once the enforcement deadline has passed. |
+| `menubarPreparingMessage` | string | v2.0.0 | `Update overdue` | Text displayed in the menu bar once the enforcement deadline has passed. |
 | `hideStatus` | boolean | v2.1.0 | `false` | Hide the download and disk space status in the popover. |
 | `hideIconWhenUpToDate` | boolean | v1.0.0 | `false` | Remove the SUMB icon from the menu bar when the Mac is up to date. |
 
