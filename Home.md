@@ -27,7 +27,7 @@ File domain: `fr.jeremyb.sumb`
 | `demoMode` | boolean | v2.0.2 | `false` | Lock the Demo mode. Set it to `false` to keep users from turning it on. |
 | `hideSettings` | boolean | v2.0.0 | `false` | Hide the Settings menu. Holding Option while right-clicking the menu bar icon still reveals it, as does relaunching SUMB.app. |
 | `ignoreAppleUpdateChannel` | boolean | v1.0.3 | `false` | When set to `true` with no active DDM, SUMB displays the Mac as up to date, even if a macOS update is pending in System Settings. |
-| `showDockIcon` | boolean | v1.4.0 | `false` | Show the SUMB icon (with a countdown badge) in the Dock when an update is available. |
+| `showDockIcon` | boolean | v1.4.0 | `false` | Show the SUMB icon in the Dock (with a countdown badge) when an update is available. |
 | `notificationSound` | string | v1.1.1 | *(empty)* | Alert sound played with the notification and the popup reminder. Only files located in `/System/Library/Sounds` are supported. Type only the filename with its extension, not the full path (e.g., `Blow.aiff` `Sosumi.aiff` `Morse.aiff`). Leave empty for the system default tone. |
 
 #### Menubar & Popover
