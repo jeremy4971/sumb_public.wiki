@@ -208,6 +208,9 @@ Experimental. When the menu bar is full, SUMB can get hidden behind the notch. R
 
 ## Jamf Assets
 
+### Application & Custom Settings
+Import the [JSON file](https://github.com/jeremy4971/sumb_public/blob/main/jamf_assets/json_manifest/fr.jeremyb.sumb.v2.json) in a configuration profile. [Documentation](https://developer.jamf.com/jamf-pro/docs/application-custom-settings#jamf-pro).
+
 ### Extension Attribute
 
 * [Enforced macOS version and date](https://github.com/jeremy4971/sumb_public/blob/main/jamf_assets/extension_attribute/scheduled_version_date.sh)
@@ -217,7 +220,7 @@ Experimental. When the menu bar is full, SUMB can get hidden behind the notch. R
 
 #### Title Editor
 
-Access the SUMB patch definition [here](https://github.com/jeremy4971/sumb_public/blob/main/jamf_assets/software_title_editor/SUMB.json) ([documentation](https://learn.jamf.com/r/en-US/title-editor/Title_Editor_Documentation)). 
+Access the SUMB patch definition [here](https://github.com/jeremy4971/sumb_public/blob/main/jamf_assets/software_title_editor/SUMB.json). [Documentation](https://learn.jamf.com/r/en-US/title-editor/Title_Editor_Documentation). 
 
 #### Patch Management
 If you don't want to use Title Editor, you can instead add my custom patch source to your Jamf Pro server. Please note that this is still experimental. Read the [How-to guide](https://learn.jamf.com/r/en-US/jamf-pro-documentation-11.31.0/Adding_a_Patch_External_Source_to_Jamf_Pro?content-lang=en-US) for setup instructions.
