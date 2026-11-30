@@ -241,18 +241,7 @@ Create a Managed Software Update profile
 ## Miscellaneous
 
 ### Installomator / Auto Update
-To install SUMB and keep it automatically updated, add the following label to [Installomator.sh](https://github.com/Installomator/Installomator). A pull request is pending to be merged into the official script.
-```
-sumb)
-    name="SUMB"
-    type="pkg"
-    packageID="fr.jeremyb.sumb"
-    downloadURL="$(downloadURLFromGit jeremy4971 sumb_public)"
-    appNewVersion="$(versionFromGit jeremy4971 sumb_public)"
-    expectedTeamID="73MS2PM6D7"
-    blockingProcesses=( NONE )
-    ;;
-```
+SUMB is now officially available in [Installomator](https://github.com/Installomator/Installomator). Please use the label `sumb` to keep it automatically updated.
 
 <img height="500" alt="installomator-sumb" src="https://github.com/user-attachments/assets/61dd9283-e384-4ae4-b309-c2d0d7dba641" />
 
