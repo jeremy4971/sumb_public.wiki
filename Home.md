@@ -241,7 +241,7 @@ Create a Managed Software Update profile
 ## Miscellaneous
 
 ### Installomator / Auto Update
-SUMB is now officially available in [Installomator](https://github.com/Installomator/Installomator). Please use the label `sumb` to keep it automatically updated.
+SUMB is now officially available in [Installomator](https://github.com/Installomator/Installomator/blob/main/Installomator.sh). Please use the label `sumb` to keep it automatically updated.
 
 <img height="500" alt="installomator-sumb" src="https://github.com/user-attachments/assets/61dd9283-e384-4ae4-b309-c2d0d7dba641" />
 
