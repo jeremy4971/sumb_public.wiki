@@ -69,13 +69,13 @@ File domain: `fr.jeremyb.sumb`
 | `popupBody` | string | v2.0.0 | `An update to macOS $VERSION has been scheduled for $DATE.` | Message of the popup reminder. Supports `$VERSION`, `$DATE` and `$COUNTDOWN` variables. |
 | `popupUpdateButton` | string | v2.0.0 | `Update Now` | Label of the popup update button, opens Software Update. |
 | `popupRescheduleButton` | string | v2.0.0 | `Remind Me` | Label of button that opens the Scheduler window. |
-| `popupCal1MondayHours` | string | v2.0.0 | `12,17` | Hours suggested on Monday, comma-separated from 0 to 23. `12,17` suggests 12h00 and 17h00. |
-| `popupCal2TuesdayHours` | string | v2.0.0 | `12,17` | Hours suggested on Tuesday, comma-separated from 0 to 23. `12,17` suggests 12h00 and 17h00. |
-| `popupCal3WednesdayHours` | string | v2.0.0 | `12,17` | Hours suggested on Wednesday, comma-separated from 0 to 23. `12,17` suggests 12h00 and 17h00. |
-| `popupCal4ThursdayHours` | string | v2.0.0 | `12,17` | Hours suggested on Thursday, comma-separated from 0 to 23. `12,17` suggests 12h00 and 17h00. |
-| `popupCal5FridayHours` | string | v2.0.0 | `12,17` | Hours suggested on Friday, comma-separated from 0 to 23. `12,17` suggests 12h00 and 17h00. |
-| `popupCal6SaturdayHours` | string | v2.0.0 | *(empty)* | Hours suggested on Saturday, comma-separated from 0 to 23. |
-| `popupCal7SundayHours` | string | v2.0.0 | *(empty)* | Hours suggested on Sunday, comma-separated from 0 to 23. |
+| `popupCal1MondayHours` | string | v2.0.0 | `12,17` | Times when the popup appears on Monday, comma-separated from 0 to 23. `12,17` suggests 12h00 and 17h00. |
+| `popupCal2TuesdayHours` | string | v2.0.0 | `12,17` | Times when the popup appears on Tuesday, comma-separated from 0 to 23. `12,17` suggests 12h00 and 17h00. |
+| `popupCal3WednesdayHours` | string | v2.0.0 | `12,17` | Times when the popup appears on Wednesday, comma-separated from 0 to 23. `12,17` suggests 12h00 and 17h00. |
+| `popupCal4ThursdayHours` | string | v2.0.0 | `12,17` | Times when the popup appears on Thursday, comma-separated from 0 to 23. `12,17` suggests 12h00 and 17h00. |
+| `popupCal5FridayHours` | string | v2.0.0 | `12,17` | Times when the popup appears on Friday, comma-separated from 0 to 23. `12,17` suggests 12h00 and 17h00. |
+| `popupCal6SaturdayHours` | string | v2.0.0 | *(empty)* | Times when the popup appears on Saturday, comma-separated from 0 to 23. |
+| `popupCal7SundayHours` | string | v2.0.0 | *(empty)* | Times when the popup appears on Sunday, comma-separated from 0 to 23. |
 | `popupSchedulerHelp` | string | v2.0.0 | `Please select the times you are available to update your Mac.`<br>`You will get one popup reminder per selected hour.` | Instructions shown above the grid in the Scheduler window. |
 | `popupThresholdDays` | integer | v2.0.0 | `2` | Days remaining before the update deadline at which the popup reminder starts showing. |
 
