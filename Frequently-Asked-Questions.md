@@ -58,7 +58,7 @@ While I originally planned to offer this option, keeping an explicit Quit button
 
 ### Will this project be maintained in the future?
 
-As long as I rely on SUMB for my own fleet management, I will maintain it. Note that I’m quite happy with how the app looks and functions right now. I don't see any new features worth adding that wouldn't just overcomplicate things for the sake of customizability. For the next few months, I'll just be sticking to bug fixes.
+Going forward, my work on SUMB will mainly focus on keeping the app running smoothly, improving stability, and refining current features. I still add new things from my own wishlist from time to time, and I’m open to user suggestions, though I have to be quite selective. I can only take on new feature requests if they are a great fit for the app, useful to most users, technically doable without cluttering the UI, and fit within my spare time.
 
 ### My security team is reluctant to deploy this.
 
